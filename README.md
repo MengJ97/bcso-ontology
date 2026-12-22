@@ -23,7 +23,9 @@
 
 BCSO enables **interoperable, machine-readable documentation** of bronze-casting-site data and supports **SPARQL-based archaeological reasoning** across heterogeneous excavation reports and laboratory datasets.
 
-**Ontology statistics** (v1.2, TBox only):
+### Ontology statistics (v1.2)
+
+**Schema (TBox)**
 
 | Metric | Count |
 |---|---|
@@ -33,23 +35,47 @@ BCSO enables **interoperable, machine-readable documentation** of bronze-casting
 | Domain-specific object properties | 16 |
 | CIDOC CRM object properties (imported) | 7 |
 | **Total object properties** | **23** |
-| Data properties (OWL 1 `owl:DatatypeProperty`) | 5 |
-| Instance entities (Xiaomintun case study) | 138 |
+| Data properties | 5 |
+| `rdfs:subClassOf` axioms | 91 |
+| `rdfs:subPropertyOf` axioms | 16 |
+| `rdfs:domain` axioms | 18 |
+| `rdfs:range` axioms | 21 |
 | DL expressivity | ALCHIQ(D) |
 
-> **Note**: The ontology header (`owl:versionInfo`) records `"1.2"`, matching the GitHub release tag `v1.2`. This version corresponds to the revised PeerJ manuscript (manuscript ID 150181): `MetalMaterial` is no longer declared as a subclass of `RawMaterial`, so that every class in BCSO has exactly one parent and the six modules remain a disjoint partition of the hierarchy; the `Tech_CopperSmelting` instance has been renamed `Tech_CopperMelting` to reflect its role in metal melting rather than ore smelting, and is now linked to the block-mold casting step through `hasAssociationWith`; instance assertions are carried by the typed sub-properties (`featureInvolvesTechnique`, `objectInvolvesTechnique`, `featureBelongsToPeriod`, `objectBelongsToPeriod`, `siteBelongsToPeriod`, `featureHasDimension`, `objectHasDimension`); the `rdfs:range` of `hasSpatialRelation` and `hasStratigraphicRelation` is `rdf:langString`, matching the language-tagged literals in the instance data; and thirteen instance IRIs that used a slash separator now use the canonical hash separator.
+**Instances (ABox)**
+
+| Metric | Count |
+|---|---|
+| Instance entities (Xiaomintun case study) | 138 |
+| Object-property assertions | 331 |
+| Data-property assertions | 102 |
+| **Total instance-level assertions** | **433** |
+
+### Structural metrics (TBox)
+
+Computed with a local implementation of the OntoMetrics metric definitions; the formulas were checked against the definitions in B. Lantow (2016), and the resulting counts cross-checked against the class, property and axiom declarations in the ontology file.
+
+| Metric | Value |
+|---|---|
+| Inheritance richness | 1.000 |
+| Attribute richness | 0.055 |
+| Relationship richness | 0.150 |
+| Class/relation ratio | 5.688 |
+| Maximum inheritance depth | 5 |
+| Average inheritance depth | 2.69 |
 
 ---
 
-## 🗂️ Dataset Information
+## 📦 Dataset Information
 
 This repository contains the BCSO ontology schema and a real-world instance dataset from the Xiaomintun Shang Dynasty casting workshop.
 
 | File | Format | Size | Description |
 |---|---|---|---|
-| `BCSO.ttl` | Turtle | ~47 KB | Core ontology schema (TBox). 100 classes, 23 object properties, 5 data properties. |
-| `BCSO_Xiaomintun.ttl` | Turtle | ~117 KB | Instance data (ABox). 138 entities from the Xiaomintun casting workshop. Imports `BCSO.ttl`. |
-| `bcso.owl` | OWL/XML | (in release v1.2) | Same ontology in OWL/XML format, distributed via [Release v1.2](https://github.com/MengJ97/bcso-ontology/releases/tag/v1.2). |
+| `BCSO.ttl` | Turtle | ~49 KB | Core ontology schema (TBox). 100 classes, 23 object properties, 5 data properties. |
+| `BCSO_Xiaomintun.ttl` | Turtle | ~115 KB | Instance data (ABox). 138 entities from the Xiaomintun casting workshop. Imports `BCSO.ttl`. |
+| `bcso.owl` | OWL/XML | ~148 KB | Same ontology (TBox + ABox) in OWL/XML format, distributed via [Release v1.2](https://github.com/MengJ97/bcso-ontology/releases/tag/v1.2). |
+| `queries/` | Python | 8 files | Example SPARQL queries over the ontology and instance data. |
 | `LICENSE` | Plain text | 11 KB | CC BY 4.0 license text. |
 
 **External data sources** for the case study (excavation publications, not redistributed):
@@ -95,9 +121,13 @@ for row in g.query(q):
     print(f"{row['class']}: {row['n']}")
 ```
 
-### 2. Competency Question SPARQL queries
+### 2. Example queries
 
-The eight competency questions (CQ1–CQ8) defined in the manuscript's Appendix B can be executed with any SPARQL-compliant tool. The executable Python scripts are provided in the [`scripts/`](./scripts) directory of this repository, and the result tables they produce are included in [`figures/`](./figures) as Figure B1–B8.
+The [`queries/`](./queries) directory contains eight executable SPARQL query scripts (`CQ1.py`–`CQ8.py`) covering the main query patterns over this ontology: site–workshop structure, feature classification, technology–feature association, object provenance, furnace dimensions, object classification, furnace-technology distribution, and chronological attribution. Each script loads the ontology and instance data itself and prints the result set, so they can be run directly:
+
+```bash
+python queries/CQ1.py
+```
 
 ### 3. Online browsing
 
@@ -105,119 +135,77 @@ The ontology resolves at the persistent URI <https://w3id.org/BCSO>, which redir
 
 ---
 
-## 📦 Requirements
+## 🔧 Requirements
 
 **To browse the ontology:**
 
 - [Protégé 5.6.5+](https://protege.stanford.edu/) (free, open-source, cross-platform)
 - Reasoner plugin: ELK or HermiT (bundled with Protégé)
+- OntoGraf plugin for the class hierarchy diagram
 
-**To run SPARQL queries / programmatic reasoning:**
+**To run the queries and scripts:**
 
-| Requirement | Version |
-|---|---|
-| rdflib | 6.x+ |
-| owlready2 | 0.4+ (optional, for OWL API access) |
+- Python 3.8+
+- `rdflib` (`pip install rdflib`)
 
-**For DL expressivity and metric analysis:**
+**For reasoning and DL expressivity analysis:**
 
-- OWL API 4.5.29 (Java) — required for `ALCHIQ(D)` analysis as reported in the manuscript.
-- NEOntometrics (or a local owlready2 reproduction of OntoMetrics formulas) — for the structural metrics in Table VII of the manuscript.
-
----
-
-## 🛠️ Methodology
-
-BCSO was developed through an iterative ontology-engineering lifecycle following established methodologies (METHONTOLOGY; Noy & McGuinness, *Ontology Development 101*). The development followed a **"Term–Characteristics–Concept triple-driven framework"** instantiated in four phases:
-
-1. **Specification & Conceptualization** — ISO terminology principles (ISO 1087, ISO 704) provided the methodological basis. Terminological standardization was derived from authoritative Chinese archaeological excavation reports and reference works (e.g., *Ancient Chinese Metal Technology*; *Encyclopedia of Chinese Archaeology*).
-
-2. **Formalization** — Aristotelian ontology underpins the hierarchical structure through genus-differentia definitions. Object properties were designed to capture three fundamental dimensions: spatial hierarchy (`isLocatedIn`, `hasFeature`, `excavatedFrom`), temporal association (`belongsToPeriod`), and technological process (`involvesTechnique`).
-
-3. **Implementation** — BCSO adheres to W3C semantic-web standards (OWL 2, RDF/XML, Turtle), formally grounded in Description Logics (DLs). The ontology uses `rdf:langString` for bilingual (Chinese–English) labels, supporting accessibility while maintaining compatibility with CIDOC CRM's `P3_has_note` pattern.
-
-4. **Evaluation** — Validation combined (a) automated reasoning with ELK and HermiT, (b) structural-metric analysis using a local owlready2 reproduction of OntoMetrics formulas, and (c) competency-question evaluation (eight CQs) executed via SPARQL against the 138-entity Xiaomintun instance dataset.
-
-**Alignment with CIDOC CRM** — BCSO is anchored to CIDOC CRM (ISO 21127) using a **"hierarchical correspondence and layered processing"** strategy. Core BCSO classes map to the most precise corresponding CRM entities (e.g., `CastingSite` → `E27_Site`; workshop components → `E25_Human-Made_Feature`); coarser CRM entities are mapped via hierarchical inheritance (BCSO classes subclass parent CRM classes while retaining domain-specific specializations). Object-property alignment is the primary mechanism for semantic correspondence. Mapping tables are provided in the manuscript (Tables V–VI).
-
-**FAIR compliance** — BCSO follows the [FAIR principles](https://www.go-fair.org/fair-principles/):
-
-- **Findable** — persistent URI at `https://w3id.org/BCSO`; Dublin Core metadata (`dcterms:creator`, `dcterms:description`, `dcterms:license`).
-- **Accessible** — distributed in standard W3C formats (OWL 2, RDF/XML, Turtle); no proprietary formats or access restrictions.
-- **Interoperable** — formal alignment with CIDOC CRM; uses rdfs:label for bilingual accessibility.
-- **Reusable** — released under CC BY 4.0; version-tracked via `owl:versionInfo` and GitHub releases.
+- OWL API 4.5.29 (Java) — required for the `ALCHIQ(D)` analysis
+- NEOntometrics (or a local owlready2 reproduction of the OntoMetrics formulas) — for the structural metrics above
 
 ---
 
-## 📚 Citations
+## 🤔 Methodology
 
-If you use BCSO in academic work, please cite the associated peer-reviewed publication:
+**Ontology engineering.** BCSO was built following an iterative lifecycle informed by established methodologies such as METHONTOLOGY, the Noy & McGuinness guide, and ISO 1087/704 terminology principles. The class hierarchy is Aristotelian (genus–differentia), with intermediate classes retained so that the upper structure can be specialized for further sites without alteration. Each class belongs to exactly one of the six modules; module membership follows a single rule — a class belongs to the module of its nearest ancestor that is a module root.
 
-**Primary citation (PeerJ manuscript — under review):**
+**Formalization.** All classes and properties carry bilingual labels (Chinese and English) and, where a term has an established definition in the archaeological literature, an `rdfs:comment` stating it. The vocabulary is derived from published Chinese archaeological terminology rather than from ad-hoc naming. The core classes are aligned to CIDOC CRM using a hierarchical correspondence and layered processing strategy, so that the most precise CIDOC CRM entity is used for each domain class.
 
-> Jiang M, Huang M, Chen K. (2026). *Bronze Casting Site Ontology: A bilingual ontology for modeling bronze casting production in ancient China*. **PeerJ Computer Science** (under review; manuscript ID 150181).
+**Validation.** The ontology was checked with two independent reasoners (ELK and HermiT), with a structural-metric analysis, and by manual inspection of the domain, range and parent-property declarations against the ontology file. All 433 instance-level assertions were checked against those declarations.
 
-**APA:**
+**Instance data.** The Xiaomintun instance base was extracted from published excavation reports and encoded against the ontology's class and property definitions. The `queries/` directory reproduces the main query results directly from the deposited files.
 
-```
-Jiang, M., Huang, M., & Chen, K. (2026). Bronze Casting Site Ontology:
-A bilingual ontology for modeling bronze casting production in ancient
-China. PeerJ Computer Science. (Manuscript ID 150181, under review)
-```
+---
 
-**BibTeX:**
+## 📎 Citations
+
+If you use BCSO in academic work, please cite the associated publication:
+
+> Jiang M, Huang M, Chen K. (2026). *Bronze Casting Site Ontology: A bilingual ontology for modeling bronze casting production in ancient China*. PeerJ Computer Science. (Manuscript ID 150181, under review)
+
+BibTeX:
 
 ```bibtex
-@article{bcso2026,
-  author   = {Meng Jiang and Mingyu Huang and Kunlong Chen},
-  title    = {Bronze Casting Site Ontology: A bilingual ontology for
-              modeling bronze casting production in ancient China},
-  journal  = {PeerJ Computer Science},
-  year     = {2026},
-  note     = {Manuscript ID 150181, under review},
-  url      = {https://github.com/MengJ97/bcso-ontology}
+@article{Jiang2026BCSO,
+  author  = {Jiang, Meng and Huang, Mingyu and Chen, Kunlong},
+  title   = {Bronze Casting Site Ontology: A bilingual ontology for modeling bronze casting production in ancient China},
+  journal = {PeerJ Computer Science},
+  year    = {2026},
+  note    = {Manuscript ID 150181, under review}
 }
 ```
 
-**Related prior work** (BCSO complements this ontology for Shang-Dynasty finished artifacts):
-
-> Jiang M, Lian H, Li C, Huang M, Chen K. (2026). *OSDBA: A bilingual ontology for the representation of Shang Dynasty bronze artifacts with archaeometallurgical knowledge*. **IEEE Access**, 14, 20659–20670. DOI: [10.1109/ACCESS.2026.3653659](https://doi.org/10.1109/ACCESS.2026.3653659).
-
 ---
 
-## 📄 License & Contribution Guidelines
+## 🎫 License & Contribution Guidelines
 
 ### License
 
-This work is licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
-
-You are free to:
-
-- **Share** — copy and redistribute the material in any medium or format.
-- **Adapt** — remix, transform, and build upon the material for any purpose, even commercially.
-
-Under the following terms:
-
-- **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made. Citation should follow the format in the **Citations** section above.
-
-See the [`LICENSE`](./LICENSE) file for the full legal text.
+The ontology files, the instance data and the query scripts in this repository are released under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**. See [`LICENSE`](./LICENSE) for the full text.
 
 ### Contribution Guidelines
 
-Contributions are welcome via GitHub **Issues** and **Pull Requests**:
-
-- **Bug reports / data issues** — please open an Issue describing the problem with reproducible steps.
-- **Enhancement proposals** — please open an Issue first to discuss before submitting a PR.
-- **Pull requests** — fork the repository, create a feature branch, and submit a PR with a clear description of the change.
+Contributions are welcome. Please open an issue first to discuss any substantial change, and keep pull requests focused on a single concern. When proposing changes to the schema, note that they will affect the released instance data and the query scripts.
 
 ### Maintainers
 
-- **Meng Jiang** (蒋蒙) — Institute for Cultural Heritage and History of Science & Technology, University of Science and Technology Beijing.
-- GitHub: <https://github.com/MengJ97>
+- Meng Jiang — <meng.jiang@ustb.edu.cn>
+- Mingyu Huang — <claire@ustb.edu.cn>
+- Kunlong Chen — <kunlong.chen@ustb.edu.cn>
 
 ---
 
-## 📂 Repository Structure
+## 🗂 Repository Structure
 
 ```
 bcso-ontology/
@@ -233,8 +221,7 @@ bcso-ontology/
 ├── datatypes/
 ├── css/
 ├── images/
-├── scripts/                               # CQ1.py–CQ8.py: the eight competency-question queries
-├── figures/                               # Figure B1–B8: result tables rendered from those queries
+├── queries/                               # CQ1.py–CQ8.py: example SPARQL queries over this ontology
 └── catalog-v001.xml                       # Protégé import catalog
 ```
 
