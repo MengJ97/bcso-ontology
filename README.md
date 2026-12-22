@@ -75,7 +75,7 @@ This repository contains the BCSO ontology schema and a real-world instance data
 | `BCSO.ttl` | Turtle | ~49 KB | Core ontology schema (TBox). 100 classes, 23 object properties, 5 data properties. |
 | `BCSO_Xiaomintun.ttl` | Turtle | ~115 KB | Instance data (ABox). 138 entities from the Xiaomintun casting workshop. Imports `BCSO.ttl`. |
 | `bcso.owl` | OWL/XML | ~148 KB | Same ontology (TBox + ABox) in OWL/XML format, distributed via [Release v1.2](https://github.com/MengJ97/bcso-ontology/releases/tag/v1.2). |
-| `queries/` | Python | 8 files | Example SPARQL queries over the ontology and instance data. |
+| `queries/` | Python | 10 files | Example SPARQL queries over the ontology and instance data. |
 | `LICENSE` | Plain text | 11 KB | CC BY 4.0 license text. |
 
 **External data sources** for the case study (excavation publications, not redistributed):
@@ -123,7 +123,7 @@ for row in g.query(q):
 
 ### 2. Example queries
 
-The [`queries/`](./queries) directory contains eight executable SPARQL query scripts (`CQ1.py`–`CQ8.py`) covering the main query patterns over this ontology: site–workshop structure, feature classification, technology–feature association, object provenance, furnace dimensions, object classification, furnace-technology distribution, and chronological attribution. Each script loads the ontology and instance data itself and prints the result set, so they can be run directly:
+The [`queries/`](./queries) directory contains ten executable SPARQL query scripts (`CQ1.py`–`CQ10.py`) covering the main query patterns over this ontology: site–workshop structure, feature classification, technology–feature association, object provenance, furnace dimensions, object classification, furnace-technology distribution, and chronological attribution, metal and alloy materials recorded as production input, and the production technologies associated with that input. Each script loads the ontology and instance data itself and prints the result set, so they can be run directly:
 
 ```bash
 python queries/CQ1.py
@@ -221,7 +221,7 @@ bcso-ontology/
 ├── datatypes/
 ├── css/
 ├── images/
-├── queries/                               # CQ1.py–CQ8.py: example SPARQL queries over this ontology
+├── queries/                               # CQ1.py–CQ10.py: example SPARQL queries over this ontology
 └── catalog-v001.xml                       # Protégé import catalog
 ```
 
