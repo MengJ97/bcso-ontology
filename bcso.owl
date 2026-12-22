@@ -1,0 +1,2170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="https://w3id.org/BCSO#"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#MetalMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E57_Material"/>
+    <rdfs:comment xml:lang="en">Metal materials used in casting production.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">铸造生产中使用的金属材料。</rdfs:comment>
+    <rdfs:label xml:lang="en">Metal Material</rdfs:label>
+    <rdfs:label xml:lang="zh">金属料</rdfs:label>
+    <rdfs:label xml:lang="zh">金属材料</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH2_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Core"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH2"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">高约6.2厘米,宽约4.4厘米,厚约3厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH2:2 铭文芯</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_38">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ClayStripBuiltFurnace"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <featureInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <featureHasDimension xml:lang="zh">厚约42毫米,直径因变形不详</featureHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:38 草泥条筑式熔炉_还原带部分_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Fuel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#RawMaterial"/>
+    <rdfs:comment xml:lang="en">Material used to provide heat for smelting and casting.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于为熔炼和铸造提供热量的材料。</rdfs:comment>
+    <rdfs:label xml:lang="en">Fuel</rdfs:label>
+    <rdfs:label xml:lang="zh">燃料</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2003AXS_T1806_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2003AXS_T1806第4层</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT10_3_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MasterPattern"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT103"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">高5.3厘米,泡径5.5厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT103:3 泡模</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunSite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#CastingSite"/>
+    <siteBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <siteBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH13"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH29"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH6"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGF6"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH1"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH19"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH2"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH23"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH24"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH25"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH27"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH28"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH30"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGT2铜绿锈面"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXST1802_H265"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXST1807_F43"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXST2411_F54"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXST2812_H453"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXST_H254"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H214"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H24"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H315第4层"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H420"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H481第3层"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H683"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#XiaomintunY1_F6内窑址_"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#2000AGM5049"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#2000AGT102"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#2000AGT103"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#2000AGT142"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#2000AGT144"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#2000AGT14K2"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#2001AGT4_3"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#2001AGT7RP"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#2003AXS_T1806_4"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#2003AXS_T1906_7"/>
+    <hasFeature rdf:resource="https://w3id.org/BCSO#2003AXS_T1907_7"/>
+    <isLocatedIn rdf:resource="https://w3id.org/BCSO#YinxuSiteCluster"/>
+    <rdfs:label xml:lang="en">Xiaomintun Shang Dynasty Bronze Casting Site</rdfs:label>
+    <rdfs:label xml:lang="zh">孝民屯商代铸铜遗址</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2003AXS_H315第4层">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2003AXS_H315第4层</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#hasAssociationWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P69_has_association_with"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#ProductionTechnology"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#ProductionTechnology"/>
+    <rdfs:comment xml:lang="en">Associates two production technologies that stand in a process chain, for example the melting of metal inputs and the casting technique that consumes them.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">描述生产技术间的关联，如制范技术与铸造技术的关联</rdfs:comment>
+    <rdfs:label xml:lang="en">has association with</rdfs:label>
+    <rdfs:label xml:lang="zh">有关联</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#MoldMakingSurface">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MoldMakingFacility"/>
+    <rdfs:comment xml:lang="en">Work surface used for making moulds.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于制作铸范的工作面。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Work surface used for making molds.</rdfs:comment>
+    <rdfs:label xml:lang="en">Mold Making Surface</rdfs:label>
+    <rdfs:label xml:lang="zh">制范工作面</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">残高11.5厘米,厚约4.5厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:3 圆鼎范_腹部+足部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#hasDimension">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+    <rdfs:comment xml:lang="zh">遗物或遗迹单元具有尺寸信息（文本描述）</rdfs:comment>
+    <rdfs:label xml:lang="en">has dimension</rdfs:label>
+    <rdfs:label xml:lang="zh">具有尺寸</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#TinBronze">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CopperBasedMaterial"/>
+    <rdfs:comment xml:lang="en">Copper alloy with tin as the main alloying element.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">以锡为主要合金元素的铜合金。</rdfs:comment>
+    <rdfs:label xml:lang="en">Tin Bronze</rdfs:label>
+    <rdfs:label xml:lang="zh">锡青铜</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2000AGT102">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2000AGT10②层</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Period">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E41_Appellation"/>
+    <rdfs:comment xml:lang="en">Historical period or phase.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">历史时期或阶段。</rdfs:comment>
+    <rdfs:label xml:lang="en">Period</rdfs:label>
+    <rdfs:label xml:lang="zh">时代</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#ArchaeologicalOrganization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E74_Group"/>
+    <rdfs:comment xml:lang="en">The organization responsible for archeological excavation.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">负责考古发掘工作的机构。</rdfs:comment>
+    <rdfs:label xml:lang="en">Archeological Organization</rdfs:label>
+    <rdfs:label xml:lang="zh">考古机构</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT10_3_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT103"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">残高16.5厘米,残宽17厘米,厚约5厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT103:1 方鼎范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2001AGH27">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <featureHasDimension xml:lang="zh">椭圆形，长轴10.25米,短轴残长6.4米，底距地表4.8米</featureHasDimension>
+    <hasStratigraphicRelation xml:lang="zh">叠压在F7之下,被H6_H23_M5333打破,H27打破M5139</hasStratigraphicRelation>
+    <rdfs:label xml:lang="zh">2001AGH27 灰坑（原应为取土坑，后填入垃圾）</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#BellowsPipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#SmeltingEquipment"/>
+    <rdfs:comment xml:lang="en">Pipe used to blow air into the furnace to increase combustion temperature.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于向炉内鼓风以提高燃烧温度的管道。</rdfs:comment>
+    <rdfs:label xml:lang="en">Bellows Pipe</rdfs:label>
+    <rdfs:label xml:lang="zh">鼓风管</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Province">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#AdministrativeRegion"/>
+    <rdfs:comment xml:lang="en">Province-level administrative division.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">省级行政区划。</rdfs:comment>
+    <rdfs:label xml:lang="en">Province</rdfs:label>
+    <rdfs:label xml:lang="zh">省</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_26">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Core"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残高5.2厘米,残长6厘米,残宽5.9厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:26 方形容器芯</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#FinishingArea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:comment xml:lang="en">Area where cast objects are finished and polished.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">对铸件进行修整和打磨的区域。</rdfs:comment>
+    <rdfs:label xml:lang="en">Finishing Area</rdfs:label>
+    <rdfs:label xml:lang="zh">后期处理区</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dcterms:creator>Meng Jiang</dcterms:creator>
+    <dcterms:license rdf:resource="http://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:title xml:lang="en">BCSO: A Bilingual Ontology for Modeling Bronze Casting Production in Ancient China</dcterms:title>
+    <dcterms:title xml:lang="zh">BCSO：一个面向古代中国青铜铸造生产的建模双语本体</dcterms:title>
+    <owl:versionInfo>1.2</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_2_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT142"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">残高11.5厘米,厚约2.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT142:3 觚范_上部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_H683_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Core"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H683"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">通长约16厘米,芯残长10厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">H683:4 矛芯</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#isComposedOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P45_consists_of"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#ExcavatedObject"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#MetalMaterial"/>
+    <rdfs:comment xml:lang="en">Indicates the material composition of an anthropogenic feature.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示人为遗迹单元的材料构成。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Indicates the material composition of an anthropic feature.</rdfs:comment>
+    <rdfs:label xml:lang="en">is composed of</rdfs:label>
+    <rdfs:label xml:lang="zh">由...构成</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#SmeltingFacility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:comment xml:lang="en">Facilities used for melting and smelting operations, including the furnaces in which metal inputs were melted at casting sites.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于熔炼与冶炼操作的设施，包括铸造作坊中熔炼金属料的炉设施。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Facilities specifically designed for smelting operations.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">专门用于熔炼操作的设施。</rdfs:comment>
+    <rdfs:label xml:lang="en">Smelting Facility</rdfs:label>
+    <rdfs:label xml:lang="zh">熔炼设施</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#ClayPreparation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MoldMakingTech"/>
+    <rdfs:comment xml:lang="en">Process of preparing clay for mould making.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">制备制范用泥料的过程。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Process of preparing clay for mold making.</rdfs:comment>
+    <rdfs:label xml:lang="en">Clay Preparation</rdfs:label>
+    <rdfs:label xml:lang="zh">泥料配制</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#PouringBasin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CastingEquipment"/>
+    <rdfs:comment xml:lang="en">Basin that receives molten metal and directs it into the mould.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">接收铜液并将其导入铸范的容器。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Basin that receives molten metal and directs it into the mold.</rdfs:comment>
+    <rdfs:label xml:lang="en">Pouring Basin</rdfs:label>
+    <rdfs:label xml:lang="zh">浇口杯</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CarvingKnife">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#FinishingTool"/>
+    <rdfs:comment xml:lang="en">Tool used for carving fine details on cast objects.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于在铸件上雕刻细部纹饰的工具。</rdfs:comment>
+    <rdfs:label xml:lang="en">Carving Knife</rdfs:label>
+    <rdfs:label xml:lang="zh">刻刀</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Crucible">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#SmeltingEquipment"/>
+    <rdfs:comment xml:lang="en">Container used to hold and heat metal in the melting of metal inputs for casting.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">铸造生产中用于熔炼金属料的容器。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Container used to hold and heat metal during smelting.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">熔炼过程中用于盛放和加热金属的容器。</rdfs:comment>
+    <rdfs:label xml:lang="en">Crucible</rdfs:label>
+    <rdfs:label xml:lang="zh">坩埚</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#BlockMoldCasting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CastingTechnique"/>
+    <rdfs:comment xml:lang="en">Casting technique using block moulds made of multiple sections.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">使用多块组合铸范的铸造技术。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Casting technique using block molds made of multiple sections.</rdfs:comment>
+    <rdfs:label xml:lang="en">Block Mold Casting</rdfs:label>
+    <rdfs:label xml:lang="zh">块范铸造</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#excavatedFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#ExcavatedObject"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:comment xml:lang="en">Indicates the anthropogenic feature from which the object was excavated.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示遗物出土的遗迹单元。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Indicates the anthropic feature from which the object was excavated.</rdfs:comment>
+    <rdfs:label xml:lang="en">excavated from</rdfs:label>
+    <rdfs:label xml:lang="zh">出土于遗迹</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2000AGH31">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <featureHasDimension xml:lang="zh">直径3米</featureHasDimension>
+    <hasStratigraphicRelation xml:lang="zh">开口于扰土层下</hasStratigraphicRelation>
+    <rdfs:comment xml:lang="zh">灰坑（原可能为水井，废弃后填垃圾）</rdfs:comment>
+    <rdfs:label xml:lang="zh">2000AGH31</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH28_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH28"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">高15.4厘米,厚约4.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH28:4 圆斝范_下腹部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGT7KRPit_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MasterPattern"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2001AGT7KRP"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">高4.8厘米,涡径2.5厘米,涡深1.5厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGT7扩扰坑:1 柱帽模_爵/斝柱帽_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH1_6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#BellowsPipe"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH1"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <objectHasDimension xml:lang="zh">长约5.5厘米,孔径0.8-1厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH1:6 陶管_鼓风管_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH6_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#FinishingTool"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH6"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_Polishing"/>
+    <isComposedOf rdf:resource="https://w3id.org/BCSO#Copper"/>
+    <objectHasDimension xml:lang="zh">通长17厘米,柄长6.5厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH6:2 铜削</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_11">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">残高7.5厘米,厚约3厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:11 簋范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#objectInvolvesTechnique">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/BCSO#involvesTechnique"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#ExcavatedObject"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#ProductionTechnology"/>
+    <rdfs:comment xml:lang="en">Indicates the production technology involved in an excavated object.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示出土遗物涉及的生产技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">object involves technique</rdfs:label>
+    <rdfs:label xml:lang="zh">遗物涉及技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#MultifunctionalWorkshopArea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:comment xml:lang="en">A multifunctional workshop area</rdfs:comment>
+    <rdfs:comment xml:lang="zh">具有多功能的作坊区域</rdfs:comment>
+    <rdfs:label xml:lang="en">Multifunctional Workshop Area</rdfs:label>
+    <rdfs:label xml:lang="zh">多功能作坊区</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT15RPit_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MasterPattern"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT15RP"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残高5.2厘米,宽5.2厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT15扰坑:1 牛首模</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#ProductionTechnology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure"/>
+    <rdfs:comment xml:lang="en">Technologies used in the casting production chain.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">铸造生产链中使用的技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">Production Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">生产技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH29_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH29"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残高9.8厘米,厚约3.5厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH29:3 觚范_上部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT10_3_7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#GrindingStone"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT103"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_Polishing"/>
+    <objectHasDimension xml:lang="zh">长轴约7厘米,短轴约6.2厘米,厚约2.7厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT103:7 磨石</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/E7_Activity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#OuterMold">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MoldingEquipment"/>
+    <rdfs:comment xml:lang="en">Outer mould that forms the exterior shape of the cast object.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">形成铸件外形的外范。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Outer mold that forms the exterior shape of the cast object.</rdfs:comment>
+    <rdfs:label xml:lang="en">Outer Mold</rdfs:label>
+    <rdfs:label xml:lang="zh">外范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGM5049Fill_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGM5049"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残长5厘米,残宽4.9厘米,厚约2.3厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGM5049填土:1 数字范_易卦范_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#belongsToPeriod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#Period"/>
+    <rdfs:comment xml:lang="en">Indicates the historical period to which the site, feature, or object belongs.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示遗址、遗迹或遗物所属的历史时期。</rdfs:comment>
+    <rdfs:label xml:lang="en">belongs to period</rdfs:label>
+    <rdfs:label xml:lang="zh">所属时期是</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_2_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT142"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">残长7.4厘米,残宽5.7厘米,厚约2.9厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT142:4 文字范_鼎足范,习刻_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#MoldMakingTech">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ProductionTechnology"/>
+    <rdfs:comment xml:lang="en">Techniques used in mould making.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">制范过程中使用的技术。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Techniques used in mold making.</rdfs:comment>
+    <rdfs:label xml:lang="en">Mold Making Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">制范技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH13_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH13"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">直径10.2-11厘米,厚约3.3厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH13:1 兽首范_卣提梁/尊肩部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT10_2_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MasterPattern"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT102"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残高6.5厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT102:4 斝模</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#GeographicUnit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Region"/>
+    <rdfs:comment xml:lang="en">Geographical unit such as mountains, rivers, plains.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">地理单元，如山脉、河流、平原等。</rdfs:comment>
+    <rdfs:label xml:lang="en">Geographic Unit</rdfs:label>
+    <rdfs:label xml:lang="zh">地理单元</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT10_2_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT102"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">残高8厘米,厚约2.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT102:1 簋范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/E53_Place">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2001AGH25">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2001AGH25</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2003AXST2411_F54">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#CastingWorkshop"/>
+    <siteBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <hasDimension xml:lang="zh">直径约290厘米</hasDimension>
+    <hasStratigraphicRelation xml:lang="zh">开口于扰土层下,打破商代灰沟G10,北部被近代坑和商代灰坑H414打破</hasStratigraphicRelation>
+    <rdfs:label xml:lang="zh">2003AXST2411-F54</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#YinxuPeriodIV">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Phase"/>
+    <rdfs:label xml:lang="en">Yinxu Period IV</rdfs:label>
+    <rdfs:label xml:lang="zh">殷墟四期</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH19_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH19"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">残高7.5厘米,厚约2.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH19:4 爵_角_范_腹部+錾部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#MasterPattern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MoldingEquipment"/>
+    <rdfs:comment xml:lang="en">Original pattern used to make moulds.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于制作铸范的原始模型。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Original pattern used to make molds.</rdfs:comment>
+    <rdfs:label xml:lang="en">Master Pattern</rdfs:label>
+    <rdfs:label xml:lang="zh">母模</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_H420_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ClayStripBuiltFurnace"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H420"/>
+    <featureInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <featureHasDimension xml:lang="zh">弦长20厘米,弦高1厘米,复原直径约100厘米,厚5厘米</featureHasDimension>
+    <rdfs:label xml:lang="zh">H420:1 草泥条筑式熔炉</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_4_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT144"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">残长7.2厘米,残宽4.1厘米,厚约2.3厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT144:1 数字范_易卦范_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">高5.5厘米,厚约3.2厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:13 卣盖钮范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Phase">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Period"/>
+    <rdfs:comment xml:lang="en">Subdivision of a period for more precise dating.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">时期的细分，用于更精确的年代划分。</rdfs:comment>
+    <rdfs:label xml:lang="en">Phase</rdfs:label>
+    <rdfs:label xml:lang="zh">分期</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2003AXST1807_F43">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#CastingWorkshop"/>
+    <siteBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <hasDimension xml:lang="zh">南北最长354厘米,东西最宽320厘米</hasDimension>
+    <hasStratigraphicRelation xml:lang="zh">开口于扰土层下,西北角被近代坑和殷墟四期墓葬M423打破</hasStratigraphicRelation>
+    <rdfs:label xml:lang="zh">2003AXST1807-F43</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#MoldingEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ProductionEquipment"/>
+    <rdfs:comment xml:lang="en">Equipment used in the mould making process.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">制范过程中使用的设备。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Equipment used in the mold making process.</rdfs:comment>
+    <rdfs:label xml:lang="en">Molding Equipment</rdfs:label>
+    <rdfs:label xml:lang="zh">模具设备</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#ExcavationActivity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E7_Activity"/>
+    <rdfs:comment xml:lang="en">Archaeological excavation work conducted at the site.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">在遗址进行的考古发掘工作。</rdfs:comment>
+    <rdfs:label xml:lang="en">Excavation Activity</rdfs:label>
+    <rdfs:label xml:lang="zh">发掘活动</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2003AXS_T1906_7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2003AXS_T1906第7层</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGT4_3_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#FinishingTool"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2001AGT4_3"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_Polishing"/>
+    <isComposedOf rdf:resource="https://w3id.org/BCSO#Copper"/>
+    <objectHasDimension xml:lang="zh">通长约25.5厘米,柄长11.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGT43:1 铜削</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH19_8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Crucible"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH19"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <objectHasDimension xml:lang="zh">弦长68毫米,弦高3毫米,直径约390毫米,厚14毫米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH19:8 夹砂炉_坩埚_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_56">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">H31:5残高9厘米,残宽24.8厘米,厚约3.8厘米;H31:6残高8.4厘米,残宽18厘米,厚约4.2厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:5_6 器座范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#MoldMakingFacility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:label xml:lang="en">Mold Making Facility</rdfs:label>
+    <rdfs:label xml:lang="zh">制范设施</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#OneTimeCasting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#BlockMoldCasting"/>
+    <rdfs:comment xml:lang="en">Casting technique where the object is cast in one piece.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">一次性整体浇铸的技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">One-time Casting</rdfs:label>
+    <rdfs:label xml:lang="zh">浑铸法</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#ProductionWaste">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ExcavatedObject"/>
+    <rdfs:comment xml:lang="en">Waste materials generated during production.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">生产过程中产生的废弃物。</rdfs:comment>
+    <rdfs:label xml:lang="en">Production Waste</rdfs:label>
+    <rdfs:label xml:lang="zh">生产废弃物</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#hasSpatialRelation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+    <rdfs:comment xml:lang="zh">遗迹单元在遗址中的空间位置关系（如位于遗址东南角、F6东侧等）</rdfs:comment>
+    <rdfs:label xml:lang="en">has spatial relation</rdfs:label>
+    <rdfs:label xml:lang="zh">具有空间关系</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH23_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Crucible"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH23"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <objectHasDimension xml:lang="zh">弦长49毫米,弦高2毫米,直径约300毫米,厚20毫米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH23:4 夹砂炉_坩埚_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#SmeltingEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ProductionEquipment"/>
+    <rdfs:comment xml:lang="en">Equipment used in melting and smelting processes, including the crucibles and bellows pipes used to melt metal inputs at casting sites.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">熔炼与冶炼过程中使用的设备，包括铸造作坊中用于熔炼金属料的坩埚与鼓风管。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Equipment used in the smelting process.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">熔炼过程中使用的设备。</rdfs:comment>
+    <rdfs:label xml:lang="en">Smelting Equipment</rdfs:label>
+    <rdfs:label xml:lang="zh">熔炼设备</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_16">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT142"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">长5.7厘米,宽3.4厘米,厚约2.2厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT143:16 数字范_易卦范_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_T1907_7_12">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2003AXS_T1907_7"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">高22厘米,耳高4.4厘米,厚1.4~3.3厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">T19077:1_2 分裆鼎范_两扇扣合_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH27_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Core"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH27"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残长8厘米,甬径2-3.2厘米,最宽处4.3厘米,厚约1.9厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH27:2 矛芯</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#involvesTechnique">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P67i_is_referred_to_by"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#ProductionTechnology"/>
+    <rdfs:comment xml:lang="en">Indicates the production technology involved in a feature or object.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示遗迹或遗物涉及的生产技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">involves technique</rdfs:label>
+    <rdfs:label xml:lang="zh">涉及技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CoreSpine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Core"/>
+    <rdfs:comment xml:lang="en">Metal or ceramic rod inserted in the core for reinforcement.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">插入泥芯中用于加固的金属或陶瓷棒。</rdfs:comment>
+    <rdfs:label xml:lang="en">Core Spine</rdfs:label>
+    <rdfs:label xml:lang="zh">芯骨</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2000AGT15RP">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2000AGT15扰坑</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2003AXS_T1907_7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2003AXS_T1907第7层</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2003AXST1802_H265">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <featureHasDimension xml:lang="zh">坑口东西长622厘米,南北宽525厘米;坑底东西长482厘米,南北宽422厘米</featureHasDimension>
+    <hasStratigraphicRelation xml:lang="zh">打破生土,被F44叠压,被H256和F39打破,北距F43仅数十米</hasStratigraphicRelation>
+    <rdfs:label xml:lang="zh">2003AXST1802-H265</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CastingPlatform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CastingFacility"/>
+    <rdfs:comment xml:lang="en">Platform used for casting operations.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于浇铸操作的平台。</rdfs:comment>
+    <rdfs:label xml:lang="en">Casting Platform</rdfs:label>
+    <rdfs:label xml:lang="zh">浇铸台</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_H683_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MasterPattern"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H683"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">耳高7.5厘米,座高9.7厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">H683:2 器耳兽头模</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_H24_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H24"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">范径约24厘米,盖径约19.6厘米,厚3~5.6厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">H24:1 器盖范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#AssemblyArea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#FinishingArea"/>
+    <rdfs:comment xml:lang="en">Area where different cast parts are assembled together.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">将不同铸造部件组装在一起的区域。</rdfs:comment>
+    <rdfs:label xml:lang="en">Assembly Area</rdfs:label>
+    <rdfs:label xml:lang="zh">装配区</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#isLocatedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#CastingSite"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#Region"/>
+    <rdfs:comment xml:lang="en">Indicates the geographical region where the site is located.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示遗址所在的地理区域。</rdfs:comment>
+    <rdfs:label xml:lang="en">is located in</rdfs:label>
+    <rdfs:label xml:lang="zh">位于</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#featureBelongsToPeriod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/BCSO#belongsToPeriod"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#Period"/>
+    <rdfs:comment xml:lang="en">Indicates the historical period to which the anthropogenic feature belongs.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示人为遗迹单元所属的历史时期。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Indicates the historical period to which the anthropic feature belongs.</rdfs:comment>
+    <rdfs:label xml:lang="en">feature belongs to period</rdfs:label>
+    <rdfs:label xml:lang="zh">遗迹所属时期是</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ClayStripBuiltFurnace"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <featureInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <featureHasDimension xml:lang="zh">弦长95毫米,弦高3.5毫米,直径约650毫米,厚29毫米</featureHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT143:30 草泥条筑式熔炉_预热带部分_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGT7RPit_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Core"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2001AGT7RP"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">高约3.5厘米,厚约2.2厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGT7扰坑:1 回炉芯_暗芯_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2000AGH13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2000AGH13</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Copper">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Copper"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CopperBasedMaterial"/>
+    <rdfs:comment xml:lang="en">Pure copper metal.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">纯铜金属。</rdfs:comment>
+    <rdfs:label xml:lang="en">Copper</rdfs:label>
+    <rdfs:label xml:lang="zh">铜</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH19_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH19"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">耳高7厘米,宽6.6厘米,厚约2.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH19:1 鼎耳范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT142"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">高10.9厘米,上宽8.1厘米,厚约2.4厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT143:7 鸟首范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#TinMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MetalMaterial"/>
+    <rdfs:comment xml:lang="en">Tin metal used as raw material.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用作原料的锡金属。</rdfs:comment>
+    <rdfs:label xml:lang="en">Tin Material</rdfs:label>
+    <rdfs:label xml:lang="zh">锡料</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH29_5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#FinishingTool"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH29"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_Polishing"/>
+    <isComposedOf rdf:resource="https://w3id.org/BCSO#Copper"/>
+    <objectHasDimension xml:lang="zh">残长12.2厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH29:5 铜刻针</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_14">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MasterPattern"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT142"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">边长1.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT143:14 楞脊模_方彝/卣腹部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT10_3_5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ClayStripBuiltFurnace"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <featureInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <featureHasDimension xml:lang="zh">弦长140毫米,弦高5毫米,直径约985毫米,厚42毫米</featureHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT103:5 草泥条筑式熔炉_预热带部分_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunY1_F6内窑址_">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MoldKiln"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <featureHasDimension xml:lang="zh">残存部分推测原为方形或长方形，东西残长1.86米,南北残宽0.4米，残高0.6米</featureHasDimension>
+    <hasStratigraphicRelation xml:lang="zh">属于F6遗存,上部已被破坏,下部大部分被东周墓M5329破坏</hasStratigraphicRelation>
+    <rdfs:comment xml:lang="zh">窑址（推测为烘范窑）</rdfs:comment>
+    <rdfs:label xml:lang="zh">Y1（F6内窑址）</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Quenching">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#HeatTreatmentTech"/>
+    <rdfs:comment xml:lang="en">Heat treatment process to harden metal by rapid cooling.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">通过快速冷却使金属硬化的热处理工艺。</rdfs:comment>
+    <rdfs:label xml:lang="en">Quenching</rdfs:label>
+    <rdfs:label xml:lang="zh">淬火处理</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2000AGM5049">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2000AGM5049填土</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#ShangDynasty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Dynasty"/>
+    <rdfs:label xml:lang="en">Shang Dynasty</rdfs:label>
+    <rdfs:label xml:lang="zh">商代</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Anvil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#FinishingTool"/>
+    <rdfs:comment xml:lang="en">A tool used for hammering and shaping metal during finishing process.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">后期处理过程中用于锤打和修整金属的工具。</rdfs:comment>
+    <rdfs:label xml:lang="en">Anvil</rdfs:label>
+    <rdfs:label xml:lang="zh">砧子</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2001AGT7RP">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2001AGT7扰坑</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH6_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#FinishingTool"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH6"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_Polishing"/>
+    <isComposedOf rdf:resource="https://w3id.org/BCSO#Copper"/>
+    <objectHasDimension xml:lang="zh">长16.3厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH6:3 铜刻针</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CastingWorkshop">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CastingSite"/>
+    <rdfs:comment xml:lang="en">Workshop specifically for bronze casting production.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">专门用于铸铜生产的作坊。</rdfs:comment>
+    <rdfs:label xml:lang="en">Casting Workshop</rdfs:label>
+    <rdfs:label xml:lang="zh">铸铜作坊</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/P69_has_association_with">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/P67i_is_referred_to_by">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH28_10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH28"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">残高9.4厘米,厚约2.2厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH28:10 觚范_下部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_T1806_4_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2003AXS_T1806_4"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <rdfs:label xml:lang="zh">T18064:1 字范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_H683_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H683"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">高17.3厘米,最厚处约5.6厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">H683:3 簋范_口部+腹部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2001AGH2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2001AGH2</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#SpruePipe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CastingEquipment"/>
+    <rdfs:comment xml:lang="en">Pipe that channels molten metal into the mould cavity.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">将铜液导入铸范型腔的管道。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Pipe that channels molten metal into the mold cavity.</rdfs:comment>
+    <rdfs:label xml:lang="en">Sprue Pipe</rdfs:label>
+    <rdfs:label xml:lang="zh">浇道管</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#SeparateCasting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#BlockMoldCasting"/>
+    <rdfs:comment xml:lang="en">Casting technique where parts are cast separately and then assembled.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">各部件分别铸造后再组装的技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">Separate Casting</rdfs:label>
+    <rdfs:label xml:lang="zh">分铸法</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#ArsenicalBronze">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CopperBasedMaterial"/>
+    <rdfs:comment xml:lang="en">Copper alloy with arsenic as the main alloying element.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">以砷为主要合金元素的铜合金。</rdfs:comment>
+    <rdfs:label xml:lang="en">Arsenical Bronze</rdfs:label>
+    <rdfs:label xml:lang="zh">砷青铜</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2001AGH28">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2001AGH28</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_1415">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">H31:14残高8.4厘米,厚约3.5厘米;H31:15残高6.5厘米,厚约3厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:14_15 卣腹部范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2000AGH29">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#StoragePit"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <featureHasDimension xml:lang="zh">南北长13米,东西宽10-12米，深2.2-3.8米</featureHasDimension>
+    <hasStratigraphicRelation xml:lang="zh">开口于扰土层下,局部被F7叠压,被M5008_M5017_M5055打破</hasStratigraphicRelation>
+    <rdfs:comment xml:lang="zh">灰坑（含窖穴，取土坑后用作垃圾坑）</rdfs:comment>
+    <rdfs:label xml:lang="zh">2000AGH29</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT10_2_6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Crucible"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH13"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <objectHasDimension xml:lang="zh">弦长70毫米,弦高4毫米,直径约310毫米,厚28毫米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT102:6 夹砂炉_坩埚_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH28_7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH28"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">高12.2厘米,厚3.3-4.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH28:7 鼎足范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CulturalRegion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Region"/>
+    <rdfs:comment xml:lang="en">Region defined by cultural characteristics.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">以文化特征划分的区域。</rdfs:comment>
+    <rdfs:label xml:lang="en">Cultural Region</rdfs:label>
+    <rdfs:label xml:lang="zh">文化区</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#carriedOutBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#ExcavationActivity"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#ArchaeologicalOrganization"/>
+    <rdfs:comment xml:lang="en">Indicates the archeological organization that carried out the excavation activity.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示执行发掘活动的考古机构。</rdfs:comment>
+    <rdfs:label xml:lang="en">carried out by</rdfs:label>
+    <rdfs:label xml:lang="zh">由机构执行</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2003AXS_H481第3层">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2003AXS_H481第3层</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#hasFeature">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#CastingSite"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:comment xml:lang="en">Indicates the anthropogenic features contained within a casting site.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示铸造遗址包含的遗迹单元。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Indicates the anthropic features contained within a casting site.</rdfs:comment>
+    <rdfs:label xml:lang="en">has feature</rdfs:label>
+    <rdfs:label xml:lang="zh">包含遗迹</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#ProductionEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ExcavatedObject"/>
+    <rdfs:comment xml:lang="en">Equipment used in the production process.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">生产过程中使用的设备。</rdfs:comment>
+    <rdfs:label xml:lang="en">Production Equipment</rdfs:label>
+    <rdfs:label xml:lang="zh">生产设备</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#AbsoluteDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Period"/>
+    <rdfs:comment xml:lang="en">An absolute date represents a specific point in time, such as a particular year.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">绝对年代表示具体的时间点，如某一年。</rdfs:comment>
+    <rdfs:label xml:lang="en">Absolute Date</rdfs:label>
+    <rdfs:label xml:lang="zh">绝对年代</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#FinishingTool">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ProductionEquipment"/>
+    <rdfs:comment xml:lang="en">Tools used for finishing and polishing cast objects.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于修整和打磨铸件的工具。</rdfs:comment>
+    <rdfs:label xml:lang="en">Finishing Tool</rdfs:label>
+    <rdfs:label xml:lang="zh">修整工具</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_78">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">H31:7残高11.5厘米,厚约3.2厘米;H31:8残高6厘米,厚约3厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:7_8 簋范_两扇扣合_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2000AGT142">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2000AGT14②层</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH23_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH23"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">残高8.9厘米,截面长约2.7厘米,宽1.6-2.7厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH23:3 数字范_易卦范,鼎耳范_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_1222">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">H31:12残高16.2厘米,残宽10-12厘米,厚约4.4厘米;H31:22残高10.2厘米,残宽8.1厘米,厚约3.4厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:12_22 簋耳及垂珥范_两扇扣合_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/E29_Design_or_Procedure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_H315_4_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Crucible"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H315第4层"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <objectHasDimension xml:lang="zh">弦长7.8厘米,弦高0.3厘米,复原直径约47厘米,厚2.5厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">H3154:1 夹砂炉_坩埚_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH30_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#FinishingTool"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH30"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_Polishing"/>
+    <isComposedOf rdf:resource="https://w3id.org/BCSO#Copper"/>
+    <objectHasDimension xml:lang="zh">通长13.5厘米,柄长4.6厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH30:3 铜削</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#RitualPit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <rdfs:comment xml:lang="en">Pit used for ritual purposes.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于祭祀的坑穴。</rdfs:comment>
+    <rdfs:label xml:lang="en">Ritual Pit</rdfs:label>
+    <rdfs:label xml:lang="zh">祭祀坑</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_H683_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MasterPattern"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H683"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">腹高约9.4厘米,耳高5.2厘米,胎厚约5.2厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">H683:1 分裆鼎模</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#objectBelongsToPeriod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/BCSO#belongsToPeriod"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#ExcavatedObject"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#Period"/>
+    <rdfs:comment xml:lang="en">Indicates the historical period to which the excavated object belongs.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示出土遗物所属的历史时期。</rdfs:comment>
+    <rdfs:label xml:lang="en">object belongs to period</rdfs:label>
+    <rdfs:label xml:lang="zh">遗物所属时期是</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CharcoalSmelting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#SmeltingTechnology"/>
+    <rdfs:comment xml:lang="en">Smelting process using charcoal as fuel and reducing agent.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">使用木炭作为燃料和还原剂的熔炼工艺。</rdfs:comment>
+    <rdfs:label xml:lang="en">Charcoal Smelting</rdfs:label>
+    <rdfs:label xml:lang="zh">木炭还原熔炼</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH24_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH24"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">钮高3厘米,宽3-4.5厘米,厚约3.4厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH24:1 盖钮范_彝/斝盖钮_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CoreMaking">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MoldMakingTech"/>
+    <rdfs:comment xml:lang="en">Process of making cores for casting.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">制作铸造用泥芯的过程。</rdfs:comment>
+    <rdfs:label xml:lang="en">Core Making</rdfs:label>
+    <rdfs:label xml:lang="zh">泥芯制作</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CastingTechnique">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ProductionTechnology"/>
+    <rdfs:comment xml:lang="en">Techniques used in the bronze casting process.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">青铜铸造过程中使用的技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">Casting Technique</rdfs:label>
+    <rdfs:label xml:lang="zh">铸造技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Pit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:comment xml:lang="en">Various types of pits at the casting site.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">铸铜遗址中的各类坑穴。</rdfs:comment>
+    <rdfs:label xml:lang="en">Pit</rdfs:label>
+    <rdfs:label xml:lang="zh">坑</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_2021">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">H31:20长16厘米,宽3.6-7.1厘米,厚2.2-5厘米;H31:21高11厘米,残长7.2厘米,厚2.6-4厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:20_21 兽首范_簋/斝錾部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#RawMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ExcavatedObject"/>
+    <rdfs:comment xml:lang="en">Raw materials used in casting production.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">铸造生产中使用的原材料。</rdfs:comment>
+    <rdfs:label xml:lang="en">Raw Material</rdfs:label>
+    <rdfs:label xml:lang="zh">原材料</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2001AGH23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#StoragePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <featureHasDimension xml:lang="zh">椭圆形，有东、南两个甬道，东西长13.95米,南北长15米_含甬道_,东道共31级台阶,南道长9.7米</featureHasDimension>
+    <hasStratigraphicRelation xml:lang="zh">开口于扰土层下,被H6_H25_H29_M5425打破,打破H20_H24_F7_F8_M5437和生土</hasStratigraphicRelation>
+    <rdfs:label xml:lang="zh">2001AGH23 灰坑（存储物品的窖穴）</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#conductedAtSite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#ExcavationActivity"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#CastingSite"/>
+    <rdfs:comment xml:lang="en">Indicates the casting site where the excavation activity was conducted.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示发掘活动进行的铸造遗址。</rdfs:comment>
+    <rdfs:label xml:lang="en">conducted at site</rdfs:label>
+    <rdfs:label xml:lang="zh">在遗址进行活动</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunExcavation2000">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ExcavationActivity"/>
+    <carriedOutBy rdf:resource="https://w3id.org/BCSO#CASSAnyangTeam"/>
+    <conductedAtSite rdf:resource="https://w3id.org/BCSO#XiaomintunSite"/>
+    <rdfs:label xml:lang="zh">2000~2001年孝民屯东南地发掘</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#BlockMold">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <rdfs:comment xml:lang="en">Mold made in sections that can be assembled and disassembled.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">可拆装的分块式铸范。</rdfs:comment>
+    <rdfs:label xml:lang="en">Block Mold</rdfs:label>
+    <rdfs:label xml:lang="zh">块范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#OxidativeRefining">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#SmeltingTechnology"/>
+    <rdfs:comment xml:lang="en">Refining process using oxidation to remove impurities.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">利用氧化去除杂质的精炼工艺。</rdfs:comment>
+    <rdfs:label xml:lang="en">Oxidative Refining</rdfs:label>
+    <rdfs:label xml:lang="zh">氧化精炼</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#AdministrativeRegion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E41_Appellation"/>
+    <rdfs:comment xml:lang="en">Administrative divisions such as provinces, cities, and counties where the site is located.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">遗址所在的行政区划，如省、市、县。</rdfs:comment>
+    <rdfs:label xml:lang="en">Administrative Region</rdfs:label>
+    <rdfs:label xml:lang="zh">行政区划</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2001AGH1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2001AGH1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#LeadBronze">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CopperBasedMaterial"/>
+    <rdfs:comment xml:lang="en">Copper alloy with lead as the main alloying element.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">以铅为主要合金元素的铜合金。</rdfs:comment>
+    <rdfs:label xml:lang="en">Lead Bronze</rdfs:label>
+    <rdfs:label xml:lang="zh">铅青铜</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_H481_3_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H481第3层"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">高10厘米,耳高4.4厘米,厚1.8~2.7厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">H4813:1 圆鼎范_耳部+上腹部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_H214_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2003AXS_H214"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <rdfs:label xml:lang="zh">H214:1 数字范_筮数易卦范_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#ExcavatedObject">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    <rdfs:comment xml:lang="en">Physical objects excavated from the archeological site.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">从考古遗址发掘出的实物。</rdfs:comment>
+    <rdfs:label xml:lang="en">Excavated Object</rdfs:label>
+    <rdfs:label xml:lang="zh">出土遗物</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ClayPiledFurnace"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <featureInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <featureHasDimension xml:lang="zh">弦长90毫米,弦高5毫米,直径约410毫米,厚28毫米</featureHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT143:20 草泥堆筑式熔炉_口沿部分_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#objectHasDimension">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/BCSO#hasDimension"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#ExcavatedObject"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+    <rdfs:comment xml:lang="zh">出土遗物具有尺寸信息（文本描述）</rdfs:comment>
+    <rdfs:label xml:lang="en">object has dimension</rdfs:label>
+    <rdfs:label xml:lang="zh">遗物具有尺寸</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#SiteCluster">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Region"/>
+    <rdfs:comment xml:lang="en">Cluster of related archeological sites.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">相关考古遗址的集群。</rdfs:comment>
+    <rdfs:label xml:lang="en">Site Cluster</rdfs:label>
+    <rdfs:label xml:lang="zh">遗址群</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#JointArchaeologicalTeam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ArchaeologicalOrganization"/>
+    <rdfs:label xml:lang="zh">联合考古队</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Annealing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#HeatTreatmentTech"/>
+    <rdfs:comment xml:lang="en">A heat treatment process to reduce hardness and increase ductility of metal.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">一种热处理工艺，用于降低金属硬度、增加延展性。</rdfs:comment>
+    <rdfs:label xml:lang="en">Annealing</rdfs:label>
+    <rdfs:label xml:lang="zh">退火处理</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#SmeltingCastingSite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CastingSite"/>
+    <rdfs:comment xml:lang="en">Site where both smelting and casting took place.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">同时进行冶炼和铸造的遗址。</rdfs:comment>
+    <rdfs:label xml:lang="en">Smelting-Casting Site</rdfs:label>
+    <rdfs:label xml:lang="zh">冶炼铸造遗址</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#siteBelongsToPeriod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/BCSO#belongsToPeriod"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#CastingSite"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#Period"/>
+    <rdfs:comment xml:lang="en">Indicates the historical period to which the casting site belongs.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示铸造遗址所属的历史时期。</rdfs:comment>
+    <rdfs:label xml:lang="en">site belongs to period</rdfs:label>
+    <rdfs:label xml:lang="zh">遗址所属时期是</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Polishing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#SurfaceTreatmentTech"/>
+    <rdfs:comment xml:lang="en">Process of smoothing and shining the surface.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">使表面光滑发亮的过程。</rdfs:comment>
+    <rdfs:label xml:lang="en">Polishing</rdfs:label>
+    <rdfs:label xml:lang="zh">打磨抛光</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#City">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#AdministrativeRegion"/>
+    <rdfs:comment xml:lang="en">City-level administrative division.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">市级行政区划。</rdfs:comment>
+    <rdfs:label xml:lang="en">City</rdfs:label>
+    <rdfs:label xml:lang="zh">市</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Tech_ClayPreparation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MoldMakingTech"/>
+    <rdfs:label xml:lang="en">Clay Preparation Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">范土备料技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#DefectiveProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ProductionWaste"/>
+    <rdfs:comment xml:lang="en">Casting products with defects or failures.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">有缺陷或铸造失败的产品。</rdfs:comment>
+    <rdfs:label xml:lang="en">Defective Product</rdfs:label>
+    <rdfs:label xml:lang="zh">残次品</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2001AGH19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <rdfs:label xml:lang="zh">2001AGH19</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#MoldAssembly">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MoldingEquipment"/>
+    <rdfs:comment xml:lang="en">Assembly of outer mould and core for casting.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于铸造的外范与泥芯的组合。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Assembly of outer mold and core for casting.</rdfs:comment>
+    <rdfs:label xml:lang="en">Mold Assembly</rdfs:label>
+    <rdfs:label xml:lang="zh">范芯组合</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/E27_Site">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/P45_consists_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2003AXS_H683">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2003AXS_H683</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH24_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#BellowsPipe"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH24"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <objectHasDimension xml:lang="zh">长约5厘米,孔径0.7-1厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH24:3 陶管_鼓风管_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#hasStratigraphicRelation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+    <rdfs:comment xml:lang="zh">遗迹单元的地层关系（如打破H31、叠压F7等）</rdfs:comment>
+    <rdfs:label xml:lang="en">has stratigraphic relation</rdfs:label>
+    <rdfs:label xml:lang="zh">具有地层关系</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH2_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH2"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">长5.8厘米,宽3.4厘米,厚1.4-2.1厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH2:1 鱼纹范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2000AGT144">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2000AGT14④层</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">厚约4.2厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:23 觥盖范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#LeadMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MetalMaterial"/>
+    <rdfs:comment xml:lang="en">Lead metal used as raw material.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用作原料的铅金属。</rdfs:comment>
+    <rdfs:label xml:lang="en">Lead Material</rdfs:label>
+    <rdfs:label xml:lang="zh">铅料</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH30_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MasterPattern"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH30"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残高4厘米,截面直径2.3-3.1厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH30:2 耳模</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT142"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">残长3.8厘米,残宽3.6厘米,厚约3.1厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT143:15 文字范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2003AXST2812_H453">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <featureHasDimension xml:lang="zh">东西长约210厘米,南北宽166~172厘米</featureHasDimension>
+    <hasStratigraphicRelation xml:lang="zh">开口于T2812第2层_扰土层_下,直接打破生土,口部被晚期沟和商代墓葬M775打破</hasStratigraphicRelation>
+    <rdfs:label xml:lang="zh">2003AXST2812-H453</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_22">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ClayStripBuiltFurnace"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <featureInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <featureHasDimension xml:lang="zh">弦长175毫米,弦高13毫米,直径约600毫米,厚35毫米</featureHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT143:22 草泥条筑式熔炉_预热带部分_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Tech_Polishing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#SurfaceTreatmentTech"/>
+    <rdfs:label xml:lang="en">Polishing Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">打磨抛光技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CoreSupport">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Core"/>
+    <rdfs:comment xml:lang="en">Support used to hold the core in place during casting.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">浇铸过程中用于固定泥芯的支撑物。</rdfs:comment>
+    <rdfs:label xml:lang="en">Core Support</rdfs:label>
+    <rdfs:label xml:lang="zh">芯撑</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH25_123">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH25"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">H25:1厚约5厘米;H25:2厚约5.1厘米;H25:3厚约4.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH25:1_2_3 器盖范_卣盖_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2001AGH30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2001AGH30</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#LostWaxCasting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CastingTechnique"/>
+    <rdfs:comment xml:lang="en">Casting technique using wax models that are melted away.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">使用可熔化蜡模的铸造技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">Lost Wax Casting</rdfs:label>
+    <rdfs:label xml:lang="zh">失蜡法</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#AnthropogenicFeature">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature"/>
+    <rdfs:comment xml:lang="en">Human-made features at the casting site, including workshops, kilns, pits, etc.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">铸铜遗址中的人为建造遗迹，包括作坊、窑址、坑等。</rdfs:comment>
+    <rdfs:label xml:lang="en">Anthropogenic Feature</rdfs:label>
+    <rdfs:label xml:lang="zh">人为遗迹单元</rdfs:label>
+    <rdfs:label xml:lang="en">Anthropic Feature</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2001AGT7KRP">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2001AGT7扩扰坑</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH1_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH1"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">高8.2厘米,宽3.8厘米,厚约3.2厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH1:3 文字范_爵/角錾范_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#featureHasDimension">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/BCSO#hasDimension"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:range rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+    <rdfs:comment xml:lang="zh">人为遗迹单元具有尺寸信息（文本描述）</rdfs:comment>
+    <rdfs:label xml:lang="en">feature has dimension</rdfs:label>
+    <rdfs:label xml:lang="zh">遗迹具有尺寸</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MasterPattern"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT142"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残高6.6厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT143:13 簋模</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#ClayStripBuiltFurnace">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#SmeltingFacility"/>
+    <rdfs:comment xml:lang="en">Furnace built by coiling clay strips, used in bronze casting.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">通过盘筑草泥条方式建造的熔炉，用于青铜铸造。</rdfs:comment>
+    <rdfs:label xml:lang="en">Clay Strip-built Furnace</rdfs:label>
+    <rdfs:label xml:lang="zh">草泥条筑式熔炉</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH28_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH28"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">高8.5厘米,厚约5.2厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH28:1 圆斝范_口部+颈部_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CastingProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ExcavatedObject"/>
+    <rdfs:comment xml:lang="en">The final product of the casting process.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">铸造过程的最终产品。</rdfs:comment>
+    <rdfs:label xml:lang="en">Casting Product</rdfs:label>
+    <rdfs:label xml:lang="zh">铸造产品</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_T1906_7_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Core"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2003AXS_T1906_7"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">高13.4厘米,圈足高5厘米,圈足径10.2~14.5厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">T19067:1 卣圈足芯</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#MoldKiln">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MoldMakingFacility"/>
+    <rdfs:comment xml:lang="en">Kiln used for drying and firing moulds.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于干燥和焙烧铸范的窑。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Kiln used for drying and firing molds.</rdfs:comment>
+    <rdfs:label xml:lang="en">Mold Kiln</rdfs:label>
+    <rdfs:label xml:lang="zh">范窑</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#featureInvolvesTechnique">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/BCSO#involvesTechnique"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#ProductionTechnology"/>
+    <rdfs:comment xml:lang="en">Indicates the production technology involved in an anthropogenic feature.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示人为遗迹单元涉及的生产技术。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Indicates the production technology involved in an anthropic feature.</rdfs:comment>
+    <rdfs:label xml:lang="en">feature involves technique</rdfs:label>
+    <rdfs:label xml:lang="zh">遗迹涉及技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#locatedInAdminRegion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#CastingSite"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#AdministrativeRegion"/>
+    <rdfs:comment xml:lang="en">Indicates the administrative region where the site is located.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示遗址所在的行政区划。</rdfs:comment>
+    <rdfs:label xml:lang="en">located in administrative region</rdfs:label>
+    <rdfs:label xml:lang="zh">位于行政区划</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH24_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Core"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH24"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残长6.8厘米,宽7.2厘米,厚约3.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH24:2 盘芯</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#TinLeadBronze">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CopperBasedMaterial"/>
+    <rdfs:comment xml:lang="en">Copper alloy with both tin and lead as alloying elements.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">以锡和铅为合金元素的铜合金。</rdfs:comment>
+    <rdfs:label xml:lang="en">Tin-Lead Bronze</rdfs:label>
+    <rdfs:label xml:lang="zh">铅锡青铜</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#WastePit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <rdfs:comment xml:lang="en">Pit used for dumping waste materials.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于倾倒废弃物的坑。</rdfs:comment>
+    <rdfs:label xml:lang="en">Waste Pit</rdfs:label>
+    <rdfs:label xml:lang="zh">垃圾坑</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2001AGF6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#SmeltingFacility"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MoldMakingFacility"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <featureHasDimension xml:lang="zh">南北宽约10米,东西长16.5米以上，厚约0.55米</featureHasDimension>
+    <hasStratigraphicRelation xml:lang="zh">清去扰土层后暴露,距地表约0.3米,被F5和F7叠压,被H12_H14_多座墓葬打破,F6打破H31_H32和M5441</hasStratigraphicRelation>
+    <rdfs:comment xml:lang="zh">中部发现窑址Y1，窑北约3米处有熔炉残块堆积L1，活动面上发现三块未使用的精细陶范，垫土内有瓮棺葬3座W3-W5</rdfs:comment>
+    <rdfs:label xml:lang="zh">2001AGF6 房址（铸铜作坊区房基）</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2003AXS_H420">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2003AXS_H420</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2001AGT4_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <rdfs:label xml:lang="zh">2001AGT4③层</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH2_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MasterPattern"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH2"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残高7.6厘米,边长约3.6厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH2:3 不明模</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#GrindingStone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#FinishingTool"/>
+    <rdfs:comment xml:lang="en">Stone tool used for grinding and polishing.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于研磨和抛光的石质工具。</rdfs:comment>
+    <rdfs:label xml:lang="en">Grinding Stone</rdfs:label>
+    <rdfs:label xml:lang="zh">磨石</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#StackCasting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#CastingTechnique"/>
+    <rdfs:comment xml:lang="en">Casting technique where multiple objects are cast simultaneously in a stack.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">多个物件叠在一起同时浇铸的技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">Stack Casting</rdfs:label>
+    <rdfs:label xml:lang="zh">叠铸法</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Tech_BlockMoldCasting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#CastingTechnique"/>
+    <rdfs:label xml:lang="en">Block Mold Casting Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">块范铸造技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#County">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#AdministrativeRegion"/>
+    <rdfs:comment xml:lang="en">County-level administrative division.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">县级行政区划。</rdfs:comment>
+    <rdfs:label xml:lang="en">County</rdfs:label>
+    <rdfs:label xml:lang="zh">县/区</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunExcavation2003">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ExcavationActivity"/>
+    <carriedOutBy rdf:resource="https://w3id.org/BCSO#JointArchaeologicalTeam"/>
+    <conductedAtSite rdf:resource="https://w3id.org/BCSO#XiaomintunSite"/>
+    <rdfs:label xml:lang="zh">2003~2004年孝民屯大规模抢救性发掘</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH27_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ProductionEquipment"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH27"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_Polishing"/>
+    <objectHasDimension xml:lang="zh">高约5.1厘米,直径4.9-5.3厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH27:3 陶拍</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#PatternMolding">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MoldMakingTech"/>
+    <rdfs:comment xml:lang="en">Process of making moulds from patterns.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">从模型制作铸范的过程。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Process of making molds from patterns.</rdfs:comment>
+    <rdfs:label xml:lang="en">Pattern Molding</rdfs:label>
+    <rdfs:label xml:lang="zh">翻范技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/E74_Group">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2000AGH6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2000AGH6</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Slag">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ProductionWaste"/>
+    <rdfs:comment xml:lang="en">Waste material separated from metal during smelting.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">熔炼过程中从金属中分离出的废弃物。</rdfs:comment>
+    <rdfs:label xml:lang="en">Slag</rdfs:label>
+    <rdfs:label xml:lang="zh">炉渣</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Tech_CopperMelting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#SmeltingTechnology"/>
+    <hasAssociationWith rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <rdfs:label xml:lang="en">Copper Melting Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">铜料熔炼技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#SurfaceTreatmentTech">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ProductionTechnology"/>
+    <rdfs:comment xml:lang="en">Techniques used to treat the surface of cast objects.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于处理铸件表面的技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">Surface Treatment Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">表面处理技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Region">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E53_Place"/>
+    <rdfs:comment xml:lang="en">Geographical region where the site is located.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">遗址所在的地理区域。</rdfs:comment>
+    <rdfs:label xml:lang="en">Region</rdfs:label>
+    <rdfs:label xml:lang="zh">地区</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#PolishingSurface">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#FinishingArea"/>
+    <rdfs:comment xml:lang="en">Work surface used for polishing cast objects.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于打磨铸件的工作面。</rdfs:comment>
+    <rdfs:label xml:lang="en">Polishing Surface</rdfs:label>
+    <rdfs:label xml:lang="zh">打磨工作面</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH28_12">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Core"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH28"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残长3.8厘米,直径1.8-2.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH28:12 回炉芯_暗芯_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2001AGH1_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#GrindingStone"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2001AGH1"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_Polishing"/>
+    <objectHasDimension xml:lang="zh">直径约6.5厘米,厚约2.3厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2001AGH1:4 磨石</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#YinxuPeriodIII_IV">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Phase"/>
+    <rdfs:label xml:lang="en">Yinxu Period III/IV</rdfs:label>
+    <rdfs:label xml:lang="zh">殷墟三/四期</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#StoragePit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <rdfs:comment xml:lang="en">Pit used for storing items (cellar).</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于存储物品的坑穴（窖穴）。</rdfs:comment>
+    <rdfs:label xml:lang="en">Storage Pit</rdfs:label>
+    <rdfs:label xml:lang="zh">存储坑/窖穴</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#IntegralMold">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <rdfs:comment xml:lang="en">Mold made as a single piece without sections.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">整体制作、不分块的铸范。</rdfs:comment>
+    <rdfs:label xml:lang="en">Integral Mold</rdfs:label>
+    <rdfs:label xml:lang="zh">整范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2000AGT14K2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2000AGT14扩②层</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#ClayPiledFurnace">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#SmeltingFacility"/>
+    <rdfs:comment xml:lang="en">Furnace built by piling clay, used in bronze casting.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">通过堆筑草泥方式建造的熔炉，用于青铜铸造。</rdfs:comment>
+    <rdfs:label xml:lang="en">Clay Piled Furnace</rdfs:label>
+    <rdfs:label xml:lang="zh">草泥堆筑式熔炉</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CopperBasedMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MetalMaterial"/>
+    <rdfs:comment xml:lang="en">Materials based on copper, including pure copper and copper alloys.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">以铜为基础的材料，包括纯铜和铜合金。</rdfs:comment>
+    <rdfs:label xml:lang="en">Copper Based Material</rdfs:label>
+    <rdfs:label xml:lang="zh">铜基材料</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Tech_MoldKiln">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MoldMakingTech"/>
+    <rdfs:label xml:lang="en">Mold Kiln Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">烘范技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH31_25">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MasterPattern"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_MoldMaking"/>
+    <objectHasDimension xml:lang="zh">残高6.5厘米,直径5.5厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH31:25 不明模</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT142"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">高2.1厘米,直径2.2-3厘米,厚约0.8厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT143:6 爵柱帽范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_29">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ClayPiledFurnace"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH31"/>
+    <featureInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <featureHasDimension xml:lang="zh">厚约38毫米,直径因变形不详</featureHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT143:29 草泥堆筑式熔炉_氧化带部分_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CastingSite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E27_Site"/>
+    <rdfs:comment xml:lang="en">Archaeological site where bronze casting activities took place.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">进行青铜铸造活动的考古遗址。</rdfs:comment>
+    <rdfs:label xml:lang="en">Casting Site</rdfs:label>
+    <rdfs:label xml:lang="zh">铸造遗址</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CastingPit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <rdfs:comment xml:lang="en">Pit used for casting operations.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于浇铸操作的坑。</rdfs:comment>
+    <rdfs:label xml:lang="en">Casting Pit</rdfs:label>
+    <rdfs:label xml:lang="zh">浇铸坑</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Dynasty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#Period"/>
+    <rdfs:comment xml:lang="en">Historical period defined by ruling dynasty.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">以统治王朝定义的历史时期。</rdfs:comment>
+    <rdfs:label xml:lang="en">Dynasty</rdfs:label>
+    <rdfs:label xml:lang="zh">朝代</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Tech_MoldDrying">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MoldMakingTech"/>
+    <rdfs:label xml:lang="en">Mold Drying Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">陶范阴干技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#YinxuPeriodIII">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Phase"/>
+    <rdfs:label xml:lang="en">Yinxu Period III</rdfs:label>
+    <rdfs:label xml:lang="zh">殷墟三期</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#SmeltingTechnology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ProductionTechnology"/>
+    <rdfs:comment xml:lang="en">Techniques used in melting metal material, covering both the melting of metal inputs at casting sites and the smelting of ores.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">金属熔炼中使用的技术，既包括铸造作坊熔化金属料的环节，也包括矿石冶炼。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Techniques used in metal smelting.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">金属熔炼中使用的技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">Smelting Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">熔炼技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#wasFoundAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location"/>
+    <rdfs:domain rdf:resource="https://w3id.org/BCSO#ExcavatedObject"/>
+    <rdfs:range rdf:resource="https://w3id.org/BCSO#Region"/>
+    <rdfs:comment xml:lang="en">Indicates the location where the object was found.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">指示遗物发现的地点。</rdfs:comment>
+    <rdfs:label xml:lang="en">was found at</rdfs:label>
+    <rdfs:label xml:lang="zh">出土地点是</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2001AGT2铜绿锈面">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#PolishingSurface"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII"/>
+    <featureHasDimension xml:lang="zh">残存近方形，残存约1平方米，厚约0.5厘米</featureHasDimension>
+    <hasStratigraphicRelation xml:lang="zh">属于F5的遗存,大部分被当代房址破坏</hasStratigraphicRelation>
+    <rdfs:label xml:lang="zh">2001AGT2铜绿锈面（铸铜打磨修整作业面）</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#YinxuSiteCluster">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#SiteCluster"/>
+    <rdfs:label xml:lang="en">Yinxu</rdfs:label>
+    <rdfs:label xml:lang="zh">殷墟</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Tech_MoldMaking">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#MoldMakingTech"/>
+    <rdfs:label xml:lang="en">Mold Making Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">制范技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2003AXS_H214">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2003AXS_H214</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Core">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#MoldingEquipment"/>
+    <rdfs:comment xml:lang="en">Inner mould used to create hollow spaces in cast objects.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">用于在铸件中形成空腔的内模。</rdfs:comment>
+    <rdfs:comment xml:lang="en">Inner mold used to create hollow spaces in cast objects.</rdfs:comment>
+    <rdfs:label xml:lang="en">Core</rdfs:label>
+    <rdfs:label xml:lang="zh">泥芯</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#2000AGT103">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2000AGT10③层</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGH6_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Crucible"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#Xiaomintun2000AGH6"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_CopperMelting"/>
+    <objectHasDimension xml:lang="zh">弦长75毫米,弦高4毫米,直径约355毫米,厚22毫米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGH6:4 夹砂炉_坩埚_</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#closeMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CastingFacility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <rdfs:comment xml:lang="en">Facilities specifically designed for casting operations.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">专门用于浇铸操作的设施。</rdfs:comment>
+    <rdfs:label xml:lang="en">Casting Facility</rdfs:label>
+    <rdfs:label xml:lang="zh">浇铸设施</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#XiaomintunObj_2000AGT14K_2_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#OuterMold"/>
+    <objectBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <excavatedFrom rdf:resource="https://w3id.org/BCSO#2000AGT14K2"/>
+    <objectInvolvesTechnique rdf:resource="https://w3id.org/BCSO#Tech_BlockMoldCasting"/>
+    <objectHasDimension xml:lang="zh">高5.6-8.4厘米,厚约4.4厘米</objectHasDimension>
+    <rdfs:label xml:lang="zh">2000AGT14扩2:1 卣盖壁范</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2003AXST_H254">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#AnthropogenicFeature"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <featureHasDimension xml:lang="zh">直径335~510厘米</featureHasDimension>
+    <hasStratigraphicRelation xml:lang="zh">跨2003AXST1906_T1907_T2006和T2007这4个探方,开口于第7层_商代文化层_下,打破第8层及生土,被H261打破</hasStratigraphicRelation>
+    <rdfs:label xml:lang="zh">2003AXST-H254</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#InlayDecoration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#SurfaceTreatmentTech"/>
+    <rdfs:comment xml:lang="en">Decoration technique involving inlaying materials into the surface.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">将材料镶嵌入表面的装饰技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">Inlay Decoration</rdfs:label>
+    <rdfs:label xml:lang="zh">镶嵌装饰</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#HeatTreatmentTech">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ProductionTechnology"/>
+    <rdfs:comment xml:lang="en">Techniques used to alter metal properties through heating.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">通过加热改变金属性能的技术。</rdfs:comment>
+    <rdfs:label xml:lang="en">Heat Treatment Technology</rdfs:label>
+    <rdfs:label xml:lang="zh">热处理技术</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2001AGH24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#Pit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIV"/>
+    <rdfs:label xml:lang="zh">2001AGH24</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CastingEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/BCSO#ProductionEquipment"/>
+    <rdfs:comment xml:lang="en">Equipment used in the casting process.</rdfs:comment>
+    <rdfs:comment xml:lang="zh">浇铸过程中使用的设备。</rdfs:comment>
+    <rdfs:label xml:lang="en">Casting Equipment</rdfs:label>
+    <rdfs:label xml:lang="zh">浇铸设备</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/E25_Human-Made_Feature">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#Xiaomintun2003AXS_H24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#WastePit"/>
+    <featureBelongsToPeriod rdf:resource="https://w3id.org/BCSO#YinxuPeriodIII_IV"/>
+    <rdfs:label xml:lang="zh">2003AXS_H24</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/BCSO#CASSAnyangTeam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://w3id.org/BCSO#ArchaeologicalOrganization"/>
+    <rdfs:label xml:lang="zh">中国社会科学院考古研究所安阳工作队</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/E41_Appellation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/E57_Material">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>

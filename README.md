@@ -1,9 +1,9 @@
 # Bronze Casting Site Ontology (BCSO)
 
-**BCSO：面向古代中国青铜铸造生产的双语本体** · v1.1
+**BCSO：面向古代中国青铜铸造生产的双语本体** · v1.2
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Version: 1.1](https://img.shields.io/badge/version-1.1-blue.svg)]()
+[![Version: 1.2](https://img.shields.io/badge/version-1.2-blue.svg)]()
 [![Persistent URI](https://img.shields.io/badge/URI-https://w3id.org/BCSO-orange.svg)](https://w3id.org/BCSO)
 
 ---
@@ -23,7 +23,7 @@
 
 BCSO enables **interoperable, machine-readable documentation** of bronze-casting-site data and supports **SPARQL-based archaeological reasoning** across heterogeneous excavation reports and laboratory datasets.
 
-**Ontology statistics** (v1.1, TBox only):
+**Ontology statistics** (v1.2, TBox only):
 
 | Metric | Count |
 |---|---|
@@ -34,10 +34,10 @@ BCSO enables **interoperable, machine-readable documentation** of bronze-casting
 | CIDOC CRM object properties (imported) | 7 |
 | **Total object properties** | **23** |
 | Data properties (OWL 1 `owl:DatatypeProperty`) | 5 |
-| Instance entities (Xiaomintun case study) | 137 |
+| Instance entities (Xiaomintun case study) | 138 |
 | DL expressivity | ALCHIQ(D) |
 
-> ⚠️ **Note**: The ontology header (`owl:versionInfo`) records `"1.0"` for compatibility with the in-review PeerJ manuscript (submitted 2026-10-03). The GitHub release tag is `v1.1` (released 2026-09-26) after renaming `ArchaeologicalUnit` → `ArcheologicalOrganization`. The content of the ontology file is unchanged between v1.0 and v1.1 except for that single class rename.
+> **Note**: The ontology header (`owl:versionInfo`) records `"1.2"`, matching the GitHub release tag `v1.2`. This version corresponds to the revised PeerJ manuscript (manuscript ID 150181): `MetalMaterial` is no longer declared as a subclass of `RawMaterial`, so that every class in BCSO has exactly one parent and the six modules remain a disjoint partition of the hierarchy; the `Tech_CopperSmelting` instance has been renamed `Tech_CopperMelting` to reflect its role in metal melting rather than ore smelting, and is now linked to the block-mold casting step through `hasAssociationWith`; instance assertions are carried by the typed sub-properties (`featureInvolvesTechnique`, `objectInvolvesTechnique`, `featureBelongsToPeriod`, `objectBelongsToPeriod`, `siteBelongsToPeriod`, `featureHasDimension`, `objectHasDimension`); the `rdfs:range` of `hasSpatialRelation` and `hasStratigraphicRelation` is `rdf:langString`, matching the language-tagged literals in the instance data; and thirteen instance IRIs that used a slash separator now use the canonical hash separator.
 
 ---
 
@@ -48,8 +48,8 @@ This repository contains the BCSO ontology schema and a real-world instance data
 | File | Format | Size | Description |
 |---|---|---|---|
 | `BCSO.ttl` | Turtle | ~47 KB | Core ontology schema (TBox). 100 classes, 23 object properties, 5 data properties. |
-| `BCSO_Xiaomintun.ttl` | Turtle | ~117 KB | Instance data (ABox). 137 entities from the Xiaomintun casting workshop. Imports `BCSO.ttl`. |
-| `bcso.owl` | OWL/XML | (in release v1.1) | Same ontology in OWL/XML format, distributed via [Release v1.1](https://github.com/MengJ97/bcso-ontology/releases/tag/v1.1). |
+| `BCSO_Xiaomintun.ttl` | Turtle | ~117 KB | Instance data (ABox). 138 entities from the Xiaomintun casting workshop. Imports `BCSO.ttl`. |
+| `bcso.owl` | OWL/XML | (in release v1.2) | Same ontology in OWL/XML format, distributed via [Release v1.2](https://github.com/MengJ97/bcso-ontology/releases/tag/v1.2). |
 | `LICENSE` | Plain text | 11 KB | CC BY 4.0 license text. |
 
 **External data sources** for the case study (excavation publications, not redistributed):
@@ -65,7 +65,7 @@ This repository contains the BCSO ontology schema and a real-world instance data
 
 **Option A — Protégé (recommended for browsing)**
 
-1. Download [`BCSO.ttl`](https://raw.githubusercontent.com/MengJ97/bcso-ontology/main/BCSO.ttl) (or use `bcso.owl` from [Release v1.1](https://github.com/MengJ97/bcso-ontology/releases/tag/v1.1)).
+1. Download [`BCSO.ttl`](https://raw.githubusercontent.com/MengJ97/bcso-ontology/main/BCSO.ttl) (or use `bcso.owl` from [Release v1.2](https://github.com/MengJ97/bcso-ontology/releases/tag/v1.2)).
 2. Open in Protégé 5.6.5 (`File → Open...`).
 3. Inspect the class hierarchy via the **OntoGraf** plugin.
 4. Use the **ELK** or **HermiT** reasoner (`Reasoner → Start reasoner`) to classify the ontology.
@@ -97,7 +97,7 @@ for row in g.query(q):
 
 ### 2. Competency Question SPARQL queries
 
-The eight competency questions (CQ1–CQ8) defined in the manuscript's Appendix B can be executed with any SPARQL-compliant tool. They are available as executable Python scripts distributed alongside the PeerJ submission.
+The eight competency questions (CQ1–CQ8) defined in the manuscript's Appendix B can be executed with any SPARQL-compliant tool. The executable Python scripts are provided in the [`scripts/`](./scripts) directory of this repository, and the result tables they produce are included in [`figures/`](./figures) as Figure B1–B8.
 
 ### 3. Online browsing
 
@@ -136,7 +136,7 @@ BCSO was developed through an iterative ontology-engineering lifecycle following
 
 3. **Implementation** — BCSO adheres to W3C semantic-web standards (OWL 2, RDF/XML, Turtle), formally grounded in Description Logics (DLs). The ontology uses `rdf:langString` for bilingual (Chinese–English) labels, supporting accessibility while maintaining compatibility with CIDOC CRM's `P3_has_note` pattern.
 
-4. **Evaluation** — Validation combined (a) automated reasoning with ELK and HermiT, (b) structural-metric analysis using a local owlready2 reproduction of OntoMetrics formulas, and (c) competency-question evaluation (eight CQs) executed via SPARQL against the 137-entity Xiaomintun instance dataset.
+4. **Evaluation** — Validation combined (a) automated reasoning with ELK and HermiT, (b) structural-metric analysis using a local owlready2 reproduction of OntoMetrics formulas, and (c) competency-question evaluation (eight CQs) executed via SPARQL against the 138-entity Xiaomintun instance dataset.
 
 **Alignment with CIDOC CRM** — BCSO is anchored to CIDOC CRM (ISO 21127) using a **"hierarchical correspondence and layered processing"** strategy. Core BCSO classes map to the most precise corresponding CRM entities (e.g., `CastingSite` → `E27_Site`; workshop components → `E25_Human-Made_Feature`); coarser CRM entities are mapped via hierarchical inheritance (BCSO classes subclass parent CRM classes while retaining domain-specific specializations). Object-property alignment is the primary mechanism for semantic correspondence. Mapping tables are provided in the manuscript (Tables V–VI).
 
@@ -224,8 +224,8 @@ bcso-ontology/
 ├── README.md                              # This file
 ├── LICENSE                                # CC BY 4.0 license text
 ├── BCSO.ttl                               # Core ontology (TBox)
-├── BCSO_Xiaomintun.ttl                    # Instance data (ABox, 137 entities)
-├── bcso.owl                               # OWL/XML serialization (Release v1.1)
+├── BCSO_Xiaomintun.ttl                    # Instance data (ABox, 138 entities)
+├── bcso.owl                               # OWL/XML serialization (Release v1.2)
 ├── contents.html                          # Protégé-generated HTML index
 ├── annotationproperties/                  # Protégé-generated HTML docs
 ├── classes/
@@ -233,9 +233,11 @@ bcso-ontology/
 ├── datatypes/
 ├── css/
 ├── images/
+├── scripts/                               # CQ1.py–CQ8.py: the eight competency-question queries
+├── figures/                               # Figure B1–B8: result tables rendered from those queries
 └── catalog-v001.xml                       # Protégé import catalog
 ```
 
 ---
 
-*Last updated: 2026-10-07*
+*Last updated: 2026-12-22*

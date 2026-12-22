@@ -15,7 +15,7 @@
                          dcterms:license <http://creativecommons.org/licenses/by/4.0/> ;
                          dcterms:title "BCSO: A Bilingual Ontology for Modeling Bronze Casting Production in Ancient China"@en ,
                                        "BCSO：一个面向古代中国青铜铸造生产的建模双语本体"@zh ;
-                         owl:versionInfo "1.0" .
+                         owl:versionInfo "1.2" .
 
 #################################################################
 #    Annotation properties
@@ -153,6 +153,7 @@ crm:P69_has_association_with rdf:type owl:ObjectProperty .
                     rdfs:subPropertyOf crm:P69_has_association_with ;
                     rdfs:domain :ProductionTechnology ;
                     rdfs:range :ProductionTechnology ;
+                    rdfs:comment "Associates two production technologies that stand in a process chain, for example the melting of metal inputs and the casting technique that consumes them."@en ;
                     rdfs:comment "描述生产技术间的关联，如制范技术与铸造技术的关联"@zh ;
                     rdfs:label "has association with"@en ,
                                "有关联"@zh .
@@ -282,7 +283,7 @@ crm:P69_has_association_with rdf:type owl:ObjectProperty .
 ###  https://w3id.org/BCSO#hasSpatialRelation
 :hasSpatialRelation rdf:type owl:DatatypeProperty ;
                     rdfs:domain :AnthropogenicFeature ;
-                    rdfs:range xsd:string ;
+                    rdfs:range rdf:langString ;
                     rdfs:comment "遗迹单元在遗址中的空间位置关系（如位于遗址东南角、F6东侧等）"@zh ;
                     rdfs:label "has spatial relation"@en ,
                                "具有空间关系"@zh .
@@ -291,7 +292,7 @@ crm:P69_has_association_with rdf:type owl:ObjectProperty .
 ###  https://w3id.org/BCSO#hasStratigraphicRelation
 :hasStratigraphicRelation rdf:type owl:DatatypeProperty ;
                           rdfs:domain :AnthropogenicFeature ;
-                          rdfs:range xsd:string ;
+                          rdfs:range rdf:langString ;
                           rdfs:comment "遗迹单元的地层关系（如打破H31、叠压F7等）"@zh ;
                           rdfs:label "has stratigraphic relation"@en ,
                                      "具有地层关系"@zh .
@@ -628,8 +629,8 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Crucible
 :Crucible rdf:type owl:Class ;
           rdfs:subClassOf :SmeltingEquipment ;
-          rdfs:comment "Container used to hold and heat metal during smelting."@en ,
-                       "熔炼过程中用于盛放和加热金属的容器。"@zh ;
+          rdfs:comment "Container used to hold and heat metal in the melting of metal inputs for casting."@en ,
+                       "铸造生产中用于熔炼金属料的容器。"@zh ;
           rdfs:label "Crucible"@en ,
                      "坩埚"@zh .
 
@@ -789,8 +790,7 @@ crm:E7_Activity rdf:type owl:Class .
 
 ###  https://w3id.org/BCSO#MetalMaterial
 :MetalMaterial rdf:type owl:Class ;
-               rdfs:subClassOf crm:E57_Material ,
-                               :RawMaterial ;
+               rdfs:subClassOf crm:E57_Material ;
                rdfs:comment "Metal materials used in casting production."@en ,
                             "铸造生产中使用的金属材料。"@zh ;
                rdfs:label "Metal Material"@en ,
@@ -809,7 +809,7 @@ crm:E7_Activity rdf:type owl:Class .
 
 ###  https://w3id.org/BCSO#MoldKiln
 :MoldKiln rdf:type owl:Class ;
-           rdfs:subClassOf <https://w3id.org/BCSO/MoldMakingFacility> ;
+           rdfs:subClassOf :MoldMakingFacility ;
            rdfs:comment "Kiln used for drying and firing moulds."@en ,
                         "用于干燥和焙烧铸范的窑。"@zh ;
            rdfs:label "Mold Kiln"@en ,
@@ -818,7 +818,7 @@ crm:E7_Activity rdf:type owl:Class .
 
 ###  https://w3id.org/BCSO#MoldMakingSurface
 :MoldMakingSurface rdf:type owl:Class ;
-                    rdfs:subClassOf <https://w3id.org/BCSO/MoldMakingFacility> ;
+                    rdfs:subClassOf :MoldMakingFacility ;
                     rdfs:comment "Work surface used for making moulds."@en ,
                                  "用于制作铸范的工作面。"@zh ;
                     rdfs:label "Mold Making Surface"@en ,
@@ -1044,8 +1044,8 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#SmeltingEquipment
 :SmeltingEquipment rdf:type owl:Class ;
                    rdfs:subClassOf :ProductionEquipment ;
-                   rdfs:comment "Equipment used in the smelting process."@en ,
-                                "熔炼过程中使用的设备。"@zh ;
+                   rdfs:comment "Equipment used in melting and smelting processes, including the crucibles and bellows pipes used to melt metal inputs at casting sites."@en ,
+                                "熔炼与冶炼过程中使用的设备，包括铸造作坊中用于熔炼金属料的坩埚与鼓风管。"@zh ;
                    rdfs:label "Smelting Equipment"@en ,
                               "熔炼设备"@zh .
 
@@ -1053,8 +1053,8 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#SmeltingFacility
 :SmeltingFacility rdf:type owl:Class ;
                   rdfs:subClassOf :AnthropogenicFeature ;
-                  rdfs:comment "Facilities specifically designed for smelting operations."@en ,
-                               "专门用于熔炼操作的设施。"@zh ;
+                  rdfs:comment "Facilities used for melting and smelting operations, including the furnaces in which metal inputs were melted at casting sites."@en ,
+                               "用于熔炼与冶炼操作的设施，包括铸造作坊中熔炼金属料的炉设施。"@zh ;
                   rdfs:label "Smelting Facility"@en ,
                              "熔炼设施"@zh .
 
@@ -1062,8 +1062,8 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#SmeltingTechnology
 :SmeltingTechnology rdf:type owl:Class ;
                     rdfs:subClassOf :ProductionTechnology ;
-                    rdfs:comment "Techniques used in metal smelting."@en ,
-                                 "金属熔炼中使用的技术。"@zh ;
+                    rdfs:comment "Techniques used in melting metal material, covering both the melting of metal inputs at casting sites and the smelting of ores."@en ,
+                                 "金属熔炼中使用的技术，既包括铸造作坊熔化金属料的环节，也包括矿石冶炼。"@zh ;
                     rdfs:label "Smelting Technology"@en ,
                                "熔炼技术"@zh .
 
@@ -1140,15 +1140,15 @@ crm:E7_Activity rdf:type owl:Class .
                      "垃圾坑"@zh .
 
 
-###  https://w3id.org/BCSO/MoldMakingFacility
-<https://w3id.org/BCSO/MoldMakingFacility> rdf:type owl:Class ;
+###  https://w3id.org/BCSO#MoldMakingFacility
+:MoldMakingFacility rdf:type owl:Class ;
                                             rdfs:subClassOf :AnthropogenicFeature ;
                                             rdfs:label "Mold Making Facility"@en ,
                                                        "制范设施"@zh .
 
 
-###  https://w3id.org/BCSO/MultifunctionalWorkshopArea
-<https://w3id.org/BCSO/MultifunctionalWorkshopArea> rdf:type owl:Class ;
+###  https://w3id.org/BCSO#MultifunctionalWorkshopArea
+:MultifunctionalWorkshopArea rdf:type owl:Class ;
                                                     rdfs:subClassOf :AnthropogenicFeature ;
                                                     rdfs:comment "A multifunctional workshop area"@en ,
                                                                  "具有多功能的作坊区域"@zh ;

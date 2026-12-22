@@ -16,7 +16,7 @@
                                     dcterms:license <http://creativecommons.org/licenses/by/4.0/> ;
                                     dcterms:title "BCSO Xiaomintun Instances: Instance Data for Bronze Casting Site Ontology"@en ,
                                                   "BCSO孝民屯实例：青铜铸造遗址本体实例数据"@zh ;
-                                    owl:versionInfo "1.0-Xiaomintun" .
+                                    owl:versionInfo "1.2-Xiaomintun" .
 
 #################################################################
 #    Annotation properties
@@ -783,8 +783,7 @@ crm:E7_Activity rdf:type owl:Class .
 
 ###  https://w3id.org/BCSO#MetalMaterial
 :MetalMaterial rdf:type owl:Class ;
-               rdfs:subClassOf crm:E57_Material ,
-                               :RawMaterial ;
+               rdfs:subClassOf crm:E57_Material ;
                rdfs:comment "Metal materials used in casting production."@en ,
                             "铸造生产中使用的金属材料。"@zh ;
                rdfs:label "Metal Material"@en ,
@@ -803,7 +802,7 @@ crm:E7_Activity rdf:type owl:Class .
 
 ###  https://w3id.org/BCSO#MoldKiln
 :MoldKiln rdf:type owl:Class ;
-           rdfs:subClassOf <https://w3id.org/BCSO/MoldMakingFacility> ;
+           rdfs:subClassOf :MoldMakingFacility ;
            rdfs:comment "Kiln used for drying and firing molds."@en ,
                         "用于干燥和焙烧铸范的窑。"@zh ;
            rdfs:label "Mold Kiln"@en ,
@@ -812,7 +811,7 @@ crm:E7_Activity rdf:type owl:Class .
 
 ###  https://w3id.org/BCSO#MoldMakingSurface
 :MoldMakingSurface rdf:type owl:Class ;
-                    rdfs:subClassOf <https://w3id.org/BCSO/MoldMakingFacility> ;
+                    rdfs:subClassOf :MoldMakingFacility ;
                     rdfs:comment "Work surface used for making molds."@en ,
                                  "用于制作铸范的工作面。"@zh ;
                     rdfs:label "Mold Making Surface"@en ,
@@ -1134,15 +1133,15 @@ crm:E7_Activity rdf:type owl:Class .
                      "垃圾坑"@zh .
 
 
-###  https://w3id.org/BCSO/MoldMakingFacility
-<https://w3id.org/BCSO/MoldMakingFacility> rdf:type owl:Class ;
+###  https://w3id.org/BCSO#MoldMakingFacility
+:MoldMakingFacility rdf:type owl:Class ;
                                             rdfs:subClassOf :AnthropogenicFeature ;
                                             rdfs:label "Mold Making Facility"@en ,
                                                        "制范设施"@zh .
 
 
-###  https://w3id.org/BCSO/MultifunctionalWorkshopArea
-<https://w3id.org/BCSO/MultifunctionalWorkshopArea> rdf:type owl:Class ;
+###  https://w3id.org/BCSO#MultifunctionalWorkshopArea
+:MultifunctionalWorkshopArea rdf:type owl:Class ;
                                                     rdfs:subClassOf :AnthropogenicFeature ;
                                                     rdfs:comment "A multifunctional workshop area"@en ,
                                                                  "具有多功能的作坊区域"@zh ;
@@ -1192,10 +1191,11 @@ crm:E7_Activity rdf:type owl:Class .
                                  "范土备料技术"@zh .
 
 
-###  https://w3id.org/BCSO#Tech_CopperSmelting
-:Tech_CopperSmelting rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#Tech_CopperMelting
+:Tech_CopperMelting rdf:type owl:NamedIndividual ,
                               :SmeltingTechnology ;
-                     rdfs:label "Copper Smelting Technology"@en ,
+                     :hasAssociationWith :Tech_BlockMoldCasting ;
+                     rdfs:label "Copper Melting Technology"@en ,
                                 "铜料熔炼技术"@zh .
 
 
@@ -1230,7 +1230,7 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2000AGH13
 :Xiaomintun2000AGH13 rdf:type owl:NamedIndividual ,
                               :WastePit ;
-                     :belongsToPeriod :YinxuPeriodIV ;
+                     :featureBelongsToPeriod :YinxuPeriodIV ;
                      rdfs:label "2000AGH13"@zh .
 
 
@@ -1238,8 +1238,8 @@ crm:E7_Activity rdf:type owl:Class .
 :Xiaomintun2000AGH29 rdf:type owl:NamedIndividual ,
                               :StoragePit ,
                               :WastePit ;
-                     :belongsToPeriod :YinxuPeriodIV ;
-                     :hasDimension "南北长13米,东西宽10-12米，深2.2-3.8米"@zh ;
+                     :featureBelongsToPeriod :YinxuPeriodIV ;
+                     :featureHasDimension "南北长13米,东西宽10-12米，深2.2-3.8米"@zh ;
                      :hasStratigraphicRelation "开口于扰土层下,局部被F7叠压,被M5008_M5017_M5055打破"@zh ;
                      rdfs:comment "灰坑（含窖穴，取土坑后用作垃圾坑）"@zh ;
                      rdfs:label "2000AGH29"@zh .
@@ -1248,8 +1248,8 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2000AGH31
 :Xiaomintun2000AGH31 rdf:type owl:NamedIndividual ,
                               :WastePit ;
-                     :belongsToPeriod :YinxuPeriodIV ;
-                     :hasDimension "直径3米"@zh ;
+                     :featureBelongsToPeriod :YinxuPeriodIV ;
+                     :featureHasDimension "直径3米"@zh ;
                      :hasStratigraphicRelation "开口于扰土层下"@zh ;
                      rdfs:comment "灰坑（原可能为水井，废弃后填垃圾）"@zh ;
                      rdfs:label "2000AGH31"@zh .
@@ -1258,16 +1258,16 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2000AGH6
 :Xiaomintun2000AGH6 rdf:type owl:NamedIndividual ,
                              :WastePit ;
-                    :belongsToPeriod :YinxuPeriodIV ;
+                    :featureBelongsToPeriod :YinxuPeriodIV ;
                     rdfs:label "2000AGH6"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2001AGF6
 :Xiaomintun2001AGF6 rdf:type owl:NamedIndividual ,
                              :SmeltingFacility ,
-                             <https://w3id.org/BCSO/MoldMakingFacility> ;
-                    :belongsToPeriod :YinxuPeriodIII ;
-                    :hasDimension "南北宽约10米,东西长16.5米以上，厚约0.55米"@zh ;
+                             :MoldMakingFacility ;
+                    :featureBelongsToPeriod :YinxuPeriodIII ;
+                    :featureHasDimension "南北宽约10米,东西长16.5米以上，厚约0.55米"@zh ;
                     :hasStratigraphicRelation "清去扰土层后暴露,距地表约0.3米,被F5和F7叠压,被H12_H14_多座墓葬打破,F6打破H31_H32和M5441"@zh ;
                     rdfs:comment "中部发现窑址Y1，窑北约3米处有熔炉残块堆积L1，活动面上发现三块未使用的精细陶范，垫土内有瓮棺葬3座W3-W5"@zh ;
                     rdfs:label "2001AGF6 房址（铸铜作坊区房基）"@zh .
@@ -1276,29 +1276,29 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2001AGH1
 :Xiaomintun2001AGH1 rdf:type owl:NamedIndividual ,
                              :WastePit ;
-                    :belongsToPeriod :YinxuPeriodIV ;
+                    :featureBelongsToPeriod :YinxuPeriodIV ;
                     rdfs:label "2001AGH1"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2001AGH19
 :Xiaomintun2001AGH19 rdf:type owl:NamedIndividual ,
                               :WastePit ;
-                     :belongsToPeriod :YinxuPeriodIII ;
+                     :featureBelongsToPeriod :YinxuPeriodIII ;
                      rdfs:label "2001AGH19"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2001AGH2
 :Xiaomintun2001AGH2 rdf:type owl:NamedIndividual ,
                              :WastePit ;
-                    :belongsToPeriod :YinxuPeriodIV ;
+                    :featureBelongsToPeriod :YinxuPeriodIV ;
                     rdfs:label "2001AGH2"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2001AGH23
 :Xiaomintun2001AGH23 rdf:type owl:NamedIndividual ,
                               :StoragePit ;
-                     :belongsToPeriod :YinxuPeriodIV ;
-                     :hasDimension "椭圆形，有东、南两个甬道，东西长13.95米,南北长15米_含甬道_,东道共31级台阶,南道长9.7米"@zh ;
+                     :featureBelongsToPeriod :YinxuPeriodIV ;
+                     :featureHasDimension "椭圆形，有东、南两个甬道，东西长13.95米,南北长15米_含甬道_,东道共31级台阶,南道长9.7米"@zh ;
                      :hasStratigraphicRelation "开口于扰土层下,被H6_H25_H29_M5425打破,打破H20_H24_F7_F8_M5437和生土"@zh ;
                      rdfs:label "2001AGH23 灰坑（存储物品的窖穴）"@zh .
 
@@ -1306,22 +1306,22 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2001AGH24
 :Xiaomintun2001AGH24 rdf:type owl:NamedIndividual ,
                               :Pit ;
-                     :belongsToPeriod :YinxuPeriodIV ;
+                     :featureBelongsToPeriod :YinxuPeriodIV ;
                      rdfs:label "2001AGH24"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2001AGH25
 :Xiaomintun2001AGH25 rdf:type owl:NamedIndividual ,
                               :WastePit ;
-                     :belongsToPeriod :YinxuPeriodIV ;
+                     :featureBelongsToPeriod :YinxuPeriodIV ;
                      rdfs:label "2001AGH25"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2001AGH27
 :Xiaomintun2001AGH27 rdf:type owl:NamedIndividual ,
                               :WastePit ;
-                     :belongsToPeriod :YinxuPeriodIII ;
-                     :hasDimension "椭圆形，长轴10.25米,短轴残长6.4米，底距地表4.8米"@zh ;
+                     :featureBelongsToPeriod :YinxuPeriodIII ;
+                     :featureHasDimension "椭圆形，长轴10.25米,短轴残长6.4米，底距地表4.8米"@zh ;
                      :hasStratigraphicRelation "叠压在F7之下,被H6_H23_M5333打破,H27打破M5139"@zh ;
                      rdfs:label "2001AGH27 灰坑（原应为取土坑，后填入垃圾）"@zh .
 
@@ -1329,22 +1329,22 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2001AGH28
 :Xiaomintun2001AGH28 rdf:type owl:NamedIndividual ,
                               :WastePit ;
-                     :belongsToPeriod :YinxuPeriodIV ;
+                     :featureBelongsToPeriod :YinxuPeriodIV ;
                      rdfs:label "2001AGH28"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2001AGH30
 :Xiaomintun2001AGH30 rdf:type owl:NamedIndividual ,
                               :WastePit ;
-                     :belongsToPeriod :YinxuPeriodIV ;
+                     :featureBelongsToPeriod :YinxuPeriodIV ;
                      rdfs:label "2001AGH30"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2001AGT2铜绿锈面
 :Xiaomintun2001AGT2铜绿锈面 rdf:type owl:NamedIndividual ,
                                  :PolishingSurface ;
-                        :belongsToPeriod :YinxuPeriodIII ;
-                        :hasDimension "残存近方形，残存约1平方米，厚约0.5厘米"@zh ;
+                        :featureBelongsToPeriod :YinxuPeriodIII ;
+                        :featureHasDimension "残存近方形，残存约1平方米，厚约0.5厘米"@zh ;
                         :hasStratigraphicRelation "属于F5的遗存,大部分被当代房址破坏"@zh ;
                         rdfs:label "2001AGT2铜绿锈面（铸铜打磨修整作业面）"@zh .
 
@@ -1352,8 +1352,8 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2003AXST1802_H265
 :Xiaomintun2003AXST1802_H265 rdf:type owl:NamedIndividual ,
                                       :AnthropogenicFeature ;
-                             :belongsToPeriod :YinxuPeriodIII ;
-                             :hasDimension "坑口东西长622厘米,南北宽525厘米;坑底东西长482厘米,南北宽422厘米"@zh ;
+                             :featureBelongsToPeriod :YinxuPeriodIII ;
+                             :featureHasDimension "坑口东西长622厘米,南北宽525厘米;坑底东西长482厘米,南北宽422厘米"@zh ;
                              :hasStratigraphicRelation "打破生土,被F44叠压,被H256和F39打破,北距F43仅数十米"@zh ;
                              rdfs:label "2003AXST1802-H265"@zh .
 
@@ -1361,7 +1361,7 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2003AXST1807_F43
 :Xiaomintun2003AXST1807_F43 rdf:type owl:NamedIndividual ,
                                      :CastingWorkshop ;
-                            :belongsToPeriod :YinxuPeriodIV ;
+                            :siteBelongsToPeriod :YinxuPeriodIV ;
                             :hasDimension "南北最长354厘米,东西最宽320厘米"@zh ;
                             :hasStratigraphicRelation "开口于扰土层下,西北角被近代坑和殷墟四期墓葬M423打破"@zh ;
                             rdfs:label "2003AXST1807-F43"@zh .
@@ -1370,7 +1370,7 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2003AXST2411_F54
 :Xiaomintun2003AXST2411_F54 rdf:type owl:NamedIndividual ,
                                      :CastingWorkshop ;
-                            :belongsToPeriod :YinxuPeriodIII ;
+                            :siteBelongsToPeriod :YinxuPeriodIII ;
                             :hasDimension "直径约290厘米"@zh ;
                             :hasStratigraphicRelation "开口于扰土层下,打破商代灰沟G10,北部被近代坑和商代灰坑H414打破"@zh ;
                             rdfs:label "2003AXST2411-F54"@zh .
@@ -1379,8 +1379,8 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2003AXST2812_H453
 :Xiaomintun2003AXST2812_H453 rdf:type owl:NamedIndividual ,
                                       :AnthropogenicFeature ;
-                             :belongsToPeriod :YinxuPeriodIV ;
-                             :hasDimension "东西长约210厘米,南北宽166~172厘米"@zh ;
+                             :featureBelongsToPeriod :YinxuPeriodIV ;
+                             :featureHasDimension "东西长约210厘米,南北宽166~172厘米"@zh ;
                              :hasStratigraphicRelation "开口于T2812第2层_扰土层_下,直接打破生土,口部被晚期沟和商代墓葬M775打破"@zh ;
                              rdfs:label "2003AXST2812-H453"@zh .
 
@@ -1388,8 +1388,8 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2003AXST_H254
 :Xiaomintun2003AXST_H254 rdf:type owl:NamedIndividual ,
                                   :AnthropogenicFeature ;
-                         :belongsToPeriod :YinxuPeriodIV ;
-                         :hasDimension "直径335~510厘米"@zh ;
+                         :featureBelongsToPeriod :YinxuPeriodIV ;
+                         :featureHasDimension "直径335~510厘米"@zh ;
                          :hasStratigraphicRelation "跨2003AXST1906_T1907_T2006和T2007这4个探方,开口于第7层_商代文化层_下,打破第8层及生土,被H261打破"@zh ;
                          rdfs:label "2003AXST-H254"@zh .
 
@@ -1397,42 +1397,42 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#Xiaomintun2003AXS_H214
 :Xiaomintun2003AXS_H214 rdf:type owl:NamedIndividual ,
                                  :WastePit ;
-                        :belongsToPeriod :YinxuPeriodIII_IV ;
+                        :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                         rdfs:label "2003AXS_H214"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2003AXS_H24
 :Xiaomintun2003AXS_H24 rdf:type owl:NamedIndividual ,
                                 :WastePit ;
-                       :belongsToPeriod :YinxuPeriodIII_IV ;
+                       :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                        rdfs:label "2003AXS_H24"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2003AXS_H315第4层
 :Xiaomintun2003AXS_H315第4层 rdf:type owl:NamedIndividual ,
                                     :WastePit ;
-                           :belongsToPeriod :YinxuPeriodIII_IV ;
+                           :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                            rdfs:label "2003AXS_H315第4层"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2003AXS_H420
 :Xiaomintun2003AXS_H420 rdf:type owl:NamedIndividual ,
                                  :WastePit ;
-                        :belongsToPeriod :YinxuPeriodIII_IV ;
+                        :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                         rdfs:label "2003AXS_H420"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2003AXS_H481第3层
 :Xiaomintun2003AXS_H481第3层 rdf:type owl:NamedIndividual ,
                                     :WastePit ;
-                           :belongsToPeriod :YinxuPeriodIII_IV ;
+                           :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                            rdfs:label "2003AXS_H481第3层"@zh .
 
 
 ###  https://w3id.org/BCSO#Xiaomintun2003AXS_H683
 :Xiaomintun2003AXS_H683 rdf:type owl:NamedIndividual ,
                                  :WastePit ;
-                        :belongsToPeriod :YinxuPeriodIII_IV ;
+                        :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                         rdfs:label "2003AXS_H683"@zh .
 
 
@@ -1455,810 +1455,810 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH13_1
 :XiaomintunObj_2000AGH13_1 rdf:type owl:NamedIndividual ,
                                     :OuterMold ;
-                           :belongsToPeriod :YinxuPeriodIV ;
+                           :objectBelongsToPeriod :YinxuPeriodIV ;
                            :excavatedFrom :Xiaomintun2000AGH13 ;
-                           :involvesTechnique :Tech_MoldMaking ;
-                           :hasDimension "直径10.2-11厘米,厚约3.3厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_MoldMaking ;
+                           :objectHasDimension "直径10.2-11厘米,厚约3.3厘米"@zh ;
                            rdfs:label "2000AGH13:1 兽首范_卣提梁/尊肩部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH29_3
 :XiaomintunObj_2000AGH29_3 rdf:type owl:NamedIndividual ,
                                     :OuterMold ;
-                           :belongsToPeriod :YinxuPeriodIV ;
+                           :objectBelongsToPeriod :YinxuPeriodIV ;
                            :excavatedFrom :Xiaomintun2000AGH29 ;
-                           :involvesTechnique :Tech_MoldMaking ;
-                           :hasDimension "残高9.8厘米,厚约3.5厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_MoldMaking ;
+                           :objectHasDimension "残高9.8厘米,厚约3.5厘米"@zh ;
                            rdfs:label "2000AGH29:3 觚范_上部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH29_5
 :XiaomintunObj_2000AGH29_5 rdf:type owl:NamedIndividual ,
                                     :FinishingTool ;
-                           :belongsToPeriod :YinxuPeriodIV ;
+                           :objectBelongsToPeriod :YinxuPeriodIV ;
                            :excavatedFrom :Xiaomintun2000AGH29 ;
-                           :involvesTechnique :Tech_Polishing ;
+                           :objectInvolvesTechnique :Tech_Polishing ;
                            :isComposedOf :Copper ;
-                           :hasDimension "残长12.2厘米"@zh ;
+                           :objectHasDimension "残长12.2厘米"@zh ;
                            rdfs:label "2000AGH29:5 铜刻针"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_11
 :XiaomintunObj_2000AGH31_11 rdf:type owl:NamedIndividual ,
                                      :OuterMold ;
-                            :belongsToPeriod :YinxuPeriodIV ;
+                            :objectBelongsToPeriod :YinxuPeriodIV ;
                             :excavatedFrom :Xiaomintun2000AGH31 ;
-                            :involvesTechnique :Tech_BlockMoldCasting ;
-                            :hasDimension "残高7.5厘米,厚约3厘米"@zh ;
+                            :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                            :objectHasDimension "残高7.5厘米,厚约3厘米"@zh ;
                             rdfs:label "2000AGH31:11 簋范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_1222
 :XiaomintunObj_2000AGH31_1222 rdf:type owl:NamedIndividual ,
                                        :OuterMold ;
-                              :belongsToPeriod :YinxuPeriodIV ;
+                              :objectBelongsToPeriod :YinxuPeriodIV ;
                               :excavatedFrom :Xiaomintun2000AGH31 ;
-                              :involvesTechnique :Tech_BlockMoldCasting ;
-                              :hasDimension "H31:12残高16.2厘米,残宽10-12厘米,厚约4.4厘米;H31:22残高10.2厘米,残宽8.1厘米,厚约3.4厘米"@zh ;
+                              :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                              :objectHasDimension "H31:12残高16.2厘米,残宽10-12厘米,厚约4.4厘米;H31:22残高10.2厘米,残宽8.1厘米,厚约3.4厘米"@zh ;
                               rdfs:label "2000AGH31:12_22 簋耳及垂珥范_两扇扣合_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_13
 :XiaomintunObj_2000AGH31_13 rdf:type owl:NamedIndividual ,
                                      :OuterMold ;
-                            :belongsToPeriod :YinxuPeriodIV ;
+                            :objectBelongsToPeriod :YinxuPeriodIV ;
                             :excavatedFrom :Xiaomintun2000AGH31 ;
-                            :involvesTechnique :Tech_BlockMoldCasting ;
-                            :hasDimension "高5.5厘米,厚约3.2厘米"@zh ;
+                            :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                            :objectHasDimension "高5.5厘米,厚约3.2厘米"@zh ;
                             rdfs:label "2000AGH31:13 卣盖钮范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_1415
 :XiaomintunObj_2000AGH31_1415 rdf:type owl:NamedIndividual ,
                                        :OuterMold ;
-                              :belongsToPeriod :YinxuPeriodIV ;
+                              :objectBelongsToPeriod :YinxuPeriodIV ;
                               :excavatedFrom :Xiaomintun2000AGH31 ;
-                              :involvesTechnique :Tech_BlockMoldCasting ;
-                              :hasDimension "H31:14残高8.4厘米,厚约3.5厘米;H31:15残高6.5厘米,厚约3厘米"@zh ;
+                              :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                              :objectHasDimension "H31:14残高8.4厘米,厚约3.5厘米;H31:15残高6.5厘米,厚约3厘米"@zh ;
                               rdfs:label "2000AGH31:14_15 卣腹部范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_2021
 :XiaomintunObj_2000AGH31_2021 rdf:type owl:NamedIndividual ,
                                        :OuterMold ;
-                              :belongsToPeriod :YinxuPeriodIV ;
+                              :objectBelongsToPeriod :YinxuPeriodIV ;
                               :excavatedFrom :Xiaomintun2000AGH31 ;
-                              :involvesTechnique :Tech_BlockMoldCasting ;
-                              :hasDimension "H31:20长16厘米,宽3.6-7.1厘米,厚2.2-5厘米;H31:21高11厘米,残长7.2厘米,厚2.6-4厘米"@zh ;
+                              :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                              :objectHasDimension "H31:20长16厘米,宽3.6-7.1厘米,厚2.2-5厘米;H31:21高11厘米,残长7.2厘米,厚2.6-4厘米"@zh ;
                               rdfs:label "2000AGH31:20_21 兽首范_簋/斝錾部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_23
 :XiaomintunObj_2000AGH31_23 rdf:type owl:NamedIndividual ,
                                      :OuterMold ;
-                            :belongsToPeriod :YinxuPeriodIV ;
+                            :objectBelongsToPeriod :YinxuPeriodIV ;
                             :excavatedFrom :Xiaomintun2000AGH31 ;
-                            :involvesTechnique :Tech_BlockMoldCasting ;
-                            :hasDimension "厚约4.2厘米"@zh ;
+                            :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                            :objectHasDimension "厚约4.2厘米"@zh ;
                             rdfs:label "2000AGH31:23 觥盖范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_25
 :XiaomintunObj_2000AGH31_25 rdf:type owl:NamedIndividual ,
                                      :MasterPattern ;
-                            :belongsToPeriod :YinxuPeriodIV ;
+                            :objectBelongsToPeriod :YinxuPeriodIV ;
                             :excavatedFrom :Xiaomintun2000AGH31 ;
-                            :involvesTechnique :Tech_MoldMaking ;
-                            :hasDimension "残高6.5厘米,直径5.5厘米"@zh ;
+                            :objectInvolvesTechnique :Tech_MoldMaking ;
+                            :objectHasDimension "残高6.5厘米,直径5.5厘米"@zh ;
                             rdfs:label "2000AGH31:25 不明模"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_26
 :XiaomintunObj_2000AGH31_26 rdf:type owl:NamedIndividual ,
                                      :Core ;
-                            :belongsToPeriod :YinxuPeriodIV ;
+                            :objectBelongsToPeriod :YinxuPeriodIV ;
                             :excavatedFrom :Xiaomintun2000AGH31 ;
-                            :involvesTechnique :Tech_MoldMaking ;
-                            :hasDimension "残高5.2厘米,残长6厘米,残宽5.9厘米"@zh ;
+                            :objectInvolvesTechnique :Tech_MoldMaking ;
+                            :objectHasDimension "残高5.2厘米,残长6厘米,残宽5.9厘米"@zh ;
                             rdfs:label "2000AGH31:26 方形容器芯"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_3
 :XiaomintunObj_2000AGH31_3 rdf:type owl:NamedIndividual ,
                                     :OuterMold ;
-                           :belongsToPeriod :YinxuPeriodIV ;
+                           :objectBelongsToPeriod :YinxuPeriodIV ;
                            :excavatedFrom :Xiaomintun2000AGH31 ;
-                           :involvesTechnique :Tech_BlockMoldCasting ;
-                           :hasDimension "残高11.5厘米,厚约4.5厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                           :objectHasDimension "残高11.5厘米,厚约4.5厘米"@zh ;
                            rdfs:label "2000AGH31:3 圆鼎范_腹部+足部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_38
 :XiaomintunObj_2000AGH31_38 rdf:type owl:NamedIndividual ,
                                      :ClayStripBuiltFurnace ;
-                            :belongsToPeriod :YinxuPeriodIV ;
+                            :featureBelongsToPeriod :YinxuPeriodIV ;
                             :excavatedFrom :Xiaomintun2000AGH31 ;
-                            :involvesTechnique :Tech_CopperSmelting ;
-                            :hasDimension "厚约42毫米,直径因变形不详"@zh ;
+                            :featureInvolvesTechnique :Tech_CopperMelting ;
+                            :featureHasDimension "厚约42毫米,直径因变形不详"@zh ;
                             rdfs:label "2000AGH31:38 草泥条筑式熔炉_还原带部分_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_56
 :XiaomintunObj_2000AGH31_56 rdf:type owl:NamedIndividual ,
                                      :OuterMold ;
-                            :belongsToPeriod :YinxuPeriodIV ;
+                            :objectBelongsToPeriod :YinxuPeriodIV ;
                             :excavatedFrom :Xiaomintun2000AGH31 ;
-                            :involvesTechnique :Tech_BlockMoldCasting ;
-                            :hasDimension "H31:5残高9厘米,残宽24.8厘米,厚约3.8厘米;H31:6残高8.4厘米,残宽18厘米,厚约4.2厘米"@zh ;
+                            :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                            :objectHasDimension "H31:5残高9厘米,残宽24.8厘米,厚约3.8厘米;H31:6残高8.4厘米,残宽18厘米,厚约4.2厘米"@zh ;
                             rdfs:label "2000AGH31:5_6 器座范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH31_78
 :XiaomintunObj_2000AGH31_78 rdf:type owl:NamedIndividual ,
                                      :OuterMold ;
-                            :belongsToPeriod :YinxuPeriodIV ;
+                            :objectBelongsToPeriod :YinxuPeriodIV ;
                             :excavatedFrom :Xiaomintun2000AGH31 ;
-                            :involvesTechnique :Tech_BlockMoldCasting ;
-                            :hasDimension "H31:7残高11.5厘米,厚约3.2厘米;H31:8残高6厘米,厚约3厘米"@zh ;
+                            :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                            :objectHasDimension "H31:7残高11.5厘米,厚约3.2厘米;H31:8残高6厘米,厚约3厘米"@zh ;
                             rdfs:label "2000AGH31:7_8 簋范_两扇扣合_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH6_2
 :XiaomintunObj_2000AGH6_2 rdf:type owl:NamedIndividual ,
                                    :FinishingTool ;
-                          :belongsToPeriod :YinxuPeriodIV ;
+                          :objectBelongsToPeriod :YinxuPeriodIV ;
                           :excavatedFrom :Xiaomintun2000AGH6 ;
-                          :involvesTechnique :Tech_Polishing ;
+                          :objectInvolvesTechnique :Tech_Polishing ;
                           :isComposedOf :Copper ;
-                          :hasDimension "通长17厘米,柄长6.5厘米"@zh ;
+                          :objectHasDimension "通长17厘米,柄长6.5厘米"@zh ;
                           rdfs:label "2000AGH6:2 铜削"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH6_3
 :XiaomintunObj_2000AGH6_3 rdf:type owl:NamedIndividual ,
                                    :FinishingTool ;
-                          :belongsToPeriod :YinxuPeriodIV ;
+                          :objectBelongsToPeriod :YinxuPeriodIV ;
                           :excavatedFrom :Xiaomintun2000AGH6 ;
-                          :involvesTechnique :Tech_Polishing ;
+                          :objectInvolvesTechnique :Tech_Polishing ;
                           :isComposedOf :Copper ;
-                          :hasDimension "长16.3厘米"@zh ;
+                          :objectHasDimension "长16.3厘米"@zh ;
                           rdfs:label "2000AGH6:3 铜刻针"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGH6_4
 :XiaomintunObj_2000AGH6_4 rdf:type owl:NamedIndividual ,
                                    :Crucible ;
-                          :belongsToPeriod :YinxuPeriodIV ;
+                          :objectBelongsToPeriod :YinxuPeriodIV ;
                           :excavatedFrom :Xiaomintun2000AGH6 ;
-                          :involvesTechnique :Tech_CopperSmelting ;
-                          :hasDimension "弦长75毫米,弦高4毫米,直径约355毫米,厚22毫米"@zh ;
+                          :objectInvolvesTechnique :Tech_CopperMelting ;
+                          :objectHasDimension "弦长75毫米,弦高4毫米,直径约355毫米,厚22毫米"@zh ;
                           rdfs:label "2000AGH6:4 夹砂炉_坩埚_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGM5049Fill_1
 :XiaomintunObj_2000AGM5049Fill_1 rdf:type owl:NamedIndividual ,
                                           :OuterMold ;
-                                 :belongsToPeriod :YinxuPeriodIV ;
-                                 :excavatedFrom <https://w3id.org/BCSO/2000AGM5049> ;
-                                 :involvesTechnique :Tech_MoldMaking ;
-                                 :hasDimension "残长5厘米,残宽4.9厘米,厚约2.3厘米"@zh ;
+                                 :objectBelongsToPeriod :YinxuPeriodIV ;
+                                 :excavatedFrom :2000AGM5049 ;
+                                 :objectInvolvesTechnique :Tech_MoldMaking ;
+                                 :objectHasDimension "残长5厘米,残宽4.9厘米,厚约2.3厘米"@zh ;
                                  rdfs:label "2000AGM5049填土:1 数字范_易卦范_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT10_2_1
 :XiaomintunObj_2000AGT10_2_1 rdf:type owl:NamedIndividual ,
                                       :OuterMold ;
-                             :belongsToPeriod :YinxuPeriodIV ;
-                             :excavatedFrom <https://w3id.org/BCSO/2000AGT102> ;
-                             :involvesTechnique :Tech_BlockMoldCasting ;
-                             :hasDimension "残高8厘米,厚约2.8厘米"@zh ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
+                             :excavatedFrom :2000AGT102 ;
+                             :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                             :objectHasDimension "残高8厘米,厚约2.8厘米"@zh ;
                              rdfs:label "2000AGT102:1 簋范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT10_2_4
 :XiaomintunObj_2000AGT10_2_4 rdf:type owl:NamedIndividual ,
                                       :MasterPattern ;
-                             :belongsToPeriod :YinxuPeriodIV ;
-                             :excavatedFrom <https://w3id.org/BCSO/2000AGT102> ;
-                             :involvesTechnique :Tech_MoldMaking ;
-                             :hasDimension "残高6.5厘米"@zh ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
+                             :excavatedFrom :2000AGT102 ;
+                             :objectInvolvesTechnique :Tech_MoldMaking ;
+                             :objectHasDimension "残高6.5厘米"@zh ;
                              rdfs:label "2000AGT102:4 斝模"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT10_2_6
 :XiaomintunObj_2000AGT10_2_6 rdf:type owl:NamedIndividual ,
                                       :Crucible ;
-                             :belongsToPeriod :YinxuPeriodIV ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
                              :excavatedFrom :Xiaomintun2000AGH13 ;
-                             :involvesTechnique :Tech_CopperSmelting ;
-                             :hasDimension "弦长70毫米,弦高4毫米,直径约310毫米,厚28毫米"@zh ;
+                             :objectInvolvesTechnique :Tech_CopperMelting ;
+                             :objectHasDimension "弦长70毫米,弦高4毫米,直径约310毫米,厚28毫米"@zh ;
                              rdfs:label "2000AGT102:6 夹砂炉_坩埚_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT10_3_1
 :XiaomintunObj_2000AGT10_3_1 rdf:type owl:NamedIndividual ,
                                       :OuterMold ;
-                             :belongsToPeriod :YinxuPeriodIV ;
-                             :excavatedFrom <https://w3id.org/BCSO/2000AGT103> ;
-                             :involvesTechnique :Tech_BlockMoldCasting ;
-                             :hasDimension "残高16.5厘米,残宽17厘米,厚约5厘米"@zh ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
+                             :excavatedFrom :2000AGT103 ;
+                             :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                             :objectHasDimension "残高16.5厘米,残宽17厘米,厚约5厘米"@zh ;
                              rdfs:label "2000AGT103:1 方鼎范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT10_3_3
 :XiaomintunObj_2000AGT10_3_3 rdf:type owl:NamedIndividual ,
                                       :MasterPattern ;
-                             :belongsToPeriod :YinxuPeriodIV ;
-                             :excavatedFrom <https://w3id.org/BCSO/2000AGT103> ;
-                             :involvesTechnique :Tech_MoldMaking ;
-                             :hasDimension "高5.3厘米,泡径5.5厘米"@zh ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
+                             :excavatedFrom :2000AGT103 ;
+                             :objectInvolvesTechnique :Tech_MoldMaking ;
+                             :objectHasDimension "高5.3厘米,泡径5.5厘米"@zh ;
                              rdfs:label "2000AGT103:3 泡模"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT10_3_5
 :XiaomintunObj_2000AGT10_3_5 rdf:type owl:NamedIndividual ,
                                       :ClayStripBuiltFurnace ;
-                             :belongsToPeriod :YinxuPeriodIV ;
+                             :featureBelongsToPeriod :YinxuPeriodIV ;
                              :excavatedFrom :Xiaomintun2000AGH31 ;
-                             :involvesTechnique :Tech_CopperSmelting ;
-                             :hasDimension "弦长140毫米,弦高5毫米,直径约985毫米,厚42毫米"@zh ;
+                             :featureInvolvesTechnique :Tech_CopperMelting ;
+                             :featureHasDimension "弦长140毫米,弦高5毫米,直径约985毫米,厚42毫米"@zh ;
                              rdfs:label "2000AGT103:5 草泥条筑式熔炉_预热带部分_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT10_3_7
 :XiaomintunObj_2000AGT10_3_7 rdf:type owl:NamedIndividual ,
                                       :GrindingStone ;
-                             :belongsToPeriod :YinxuPeriodIV ;
-                             :excavatedFrom <https://w3id.org/BCSO/2000AGT103> ;
-                             :involvesTechnique :Tech_Polishing ;
-                             :hasDimension "长轴约7厘米,短轴约6.2厘米,厚约2.7厘米"@zh ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
+                             :excavatedFrom :2000AGT103 ;
+                             :objectInvolvesTechnique :Tech_Polishing ;
+                             :objectHasDimension "长轴约7厘米,短轴约6.2厘米,厚约2.7厘米"@zh ;
                              rdfs:label "2000AGT103:7 磨石"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14K_2_1
 :XiaomintunObj_2000AGT14K_2_1 rdf:type owl:NamedIndividual ,
                                        :OuterMold ;
-                              :belongsToPeriod :YinxuPeriodIV ;
-                              :excavatedFrom <https://w3id.org/BCSO/2000AGT14K2> ;
-                              :involvesTechnique :Tech_BlockMoldCasting ;
-                              :hasDimension "高5.6-8.4厘米,厚约4.4厘米"@zh ;
+                              :objectBelongsToPeriod :YinxuPeriodIV ;
+                              :excavatedFrom :2000AGT14K2 ;
+                              :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                              :objectHasDimension "高5.6-8.4厘米,厚约4.4厘米"@zh ;
                               rdfs:label "2000AGT14扩2:1 卣盖壁范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_2_3
 :XiaomintunObj_2000AGT14_2_3 rdf:type owl:NamedIndividual ,
                                       :OuterMold ;
-                             :belongsToPeriod :YinxuPeriodIV ;
-                             :excavatedFrom <https://w3id.org/BCSO/2000AGT142> ;
-                             :involvesTechnique :Tech_BlockMoldCasting ;
-                             :hasDimension "残高11.5厘米,厚约2.8厘米"@zh ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
+                             :excavatedFrom :2000AGT142 ;
+                             :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                             :objectHasDimension "残高11.5厘米,厚约2.8厘米"@zh ;
                              rdfs:label "2000AGT142:3 觚范_上部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_2_4
 :XiaomintunObj_2000AGT14_2_4 rdf:type owl:NamedIndividual ,
                                       :OuterMold ;
-                             :belongsToPeriod :YinxuPeriodIV ;
-                             :excavatedFrom <https://w3id.org/BCSO/2000AGT142> ;
-                             :involvesTechnique :Tech_BlockMoldCasting ;
-                             :hasDimension "残长7.4厘米,残宽5.7厘米,厚约2.9厘米"@zh ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
+                             :excavatedFrom :2000AGT142 ;
+                             :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                             :objectHasDimension "残长7.4厘米,残宽5.7厘米,厚约2.9厘米"@zh ;
                              rdfs:label "2000AGT142:4 文字范_鼎足范,习刻_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_13
 :XiaomintunObj_2000AGT14_3_13 rdf:type owl:NamedIndividual ,
                                        :MasterPattern ;
-                              :belongsToPeriod :YinxuPeriodIV ;
-                              :excavatedFrom <https://w3id.org/BCSO/2000AGT142> ;
-                              :involvesTechnique :Tech_MoldMaking ;
-                              :hasDimension "残高6.6厘米"@zh ;
+                              :objectBelongsToPeriod :YinxuPeriodIV ;
+                              :excavatedFrom :2000AGT142 ;
+                              :objectInvolvesTechnique :Tech_MoldMaking ;
+                              :objectHasDimension "残高6.6厘米"@zh ;
                               rdfs:label "2000AGT143:13 簋模"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_14
 :XiaomintunObj_2000AGT14_3_14 rdf:type owl:NamedIndividual ,
                                        :MasterPattern ;
-                              :belongsToPeriod :YinxuPeriodIV ;
-                              :excavatedFrom <https://w3id.org/BCSO/2000AGT142> ;
-                              :involvesTechnique :Tech_MoldMaking ;
-                              :hasDimension "边长1.8厘米"@zh ;
+                              :objectBelongsToPeriod :YinxuPeriodIV ;
+                              :excavatedFrom :2000AGT142 ;
+                              :objectInvolvesTechnique :Tech_MoldMaking ;
+                              :objectHasDimension "边长1.8厘米"@zh ;
                               rdfs:label "2000AGT143:14 楞脊模_方彝/卣腹部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_15
 :XiaomintunObj_2000AGT14_3_15 rdf:type owl:NamedIndividual ,
                                        :OuterMold ;
-                              :belongsToPeriod :YinxuPeriodIV ;
-                              :excavatedFrom <https://w3id.org/BCSO/2000AGT142> ;
-                              :involvesTechnique :Tech_BlockMoldCasting ;
-                              :hasDimension "残长3.8厘米,残宽3.6厘米,厚约3.1厘米"@zh ;
+                              :objectBelongsToPeriod :YinxuPeriodIV ;
+                              :excavatedFrom :2000AGT142 ;
+                              :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                              :objectHasDimension "残长3.8厘米,残宽3.6厘米,厚约3.1厘米"@zh ;
                               rdfs:label "2000AGT143:15 文字范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_16
 :XiaomintunObj_2000AGT14_3_16 rdf:type owl:NamedIndividual ,
                                        :OuterMold ;
-                              :belongsToPeriod :YinxuPeriodIV ;
-                              :excavatedFrom <https://w3id.org/BCSO/2000AGT142> ;
-                              :involvesTechnique :Tech_BlockMoldCasting ;
-                              :hasDimension "长5.7厘米,宽3.4厘米,厚约2.2厘米"@zh ;
+                              :objectBelongsToPeriod :YinxuPeriodIV ;
+                              :excavatedFrom :2000AGT142 ;
+                              :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                              :objectHasDimension "长5.7厘米,宽3.4厘米,厚约2.2厘米"@zh ;
                               rdfs:label "2000AGT143:16 数字范_易卦范_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_20
 :XiaomintunObj_2000AGT14_3_20 rdf:type owl:NamedIndividual ,
                                        :ClayPiledFurnace ;
-                              :belongsToPeriod :YinxuPeriodIV ;
+                              :featureBelongsToPeriod :YinxuPeriodIV ;
                               :excavatedFrom :Xiaomintun2000AGH31 ;
-                              :involvesTechnique :Tech_CopperSmelting ;
-                              :hasDimension "弦长90毫米,弦高5毫米,直径约410毫米,厚28毫米"@zh ;
+                              :featureInvolvesTechnique :Tech_CopperMelting ;
+                              :featureHasDimension "弦长90毫米,弦高5毫米,直径约410毫米,厚28毫米"@zh ;
                               rdfs:label "2000AGT143:20 草泥堆筑式熔炉_口沿部分_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_22
 :XiaomintunObj_2000AGT14_3_22 rdf:type owl:NamedIndividual ,
                                        :ClayStripBuiltFurnace ;
-                              :belongsToPeriod :YinxuPeriodIV ;
+                              :featureBelongsToPeriod :YinxuPeriodIV ;
                               :excavatedFrom :Xiaomintun2000AGH31 ;
-                              :involvesTechnique :Tech_CopperSmelting ;
-                              :hasDimension "弦长175毫米,弦高13毫米,直径约600毫米,厚35毫米"@zh ;
+                              :featureInvolvesTechnique :Tech_CopperMelting ;
+                              :featureHasDimension "弦长175毫米,弦高13毫米,直径约600毫米,厚35毫米"@zh ;
                               rdfs:label "2000AGT143:22 草泥条筑式熔炉_预热带部分_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_29
 :XiaomintunObj_2000AGT14_3_29 rdf:type owl:NamedIndividual ,
                                        :ClayPiledFurnace ;
-                              :belongsToPeriod :YinxuPeriodIV ;
+                              :featureBelongsToPeriod :YinxuPeriodIV ;
                               :excavatedFrom :Xiaomintun2000AGH31 ;
-                              :involvesTechnique :Tech_CopperSmelting ;
-                              :hasDimension "厚约38毫米,直径因变形不详"@zh ;
+                              :featureInvolvesTechnique :Tech_CopperMelting ;
+                              :featureHasDimension "厚约38毫米,直径因变形不详"@zh ;
                               rdfs:label "2000AGT143:29 草泥堆筑式熔炉_氧化带部分_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_30
 :XiaomintunObj_2000AGT14_3_30 rdf:type owl:NamedIndividual ,
                                        :ClayStripBuiltFurnace ;
-                              :belongsToPeriod :YinxuPeriodIV ;
+                              :featureBelongsToPeriod :YinxuPeriodIV ;
                               :excavatedFrom :Xiaomintun2000AGH31 ;
-                              :involvesTechnique :Tech_CopperSmelting ;
-                              :hasDimension "弦长95毫米,弦高3.5毫米,直径约650毫米,厚29毫米"@zh ;
+                              :featureInvolvesTechnique :Tech_CopperMelting ;
+                              :featureHasDimension "弦长95毫米,弦高3.5毫米,直径约650毫米,厚29毫米"@zh ;
                               rdfs:label "2000AGT143:30 草泥条筑式熔炉_预热带部分_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_6
 :XiaomintunObj_2000AGT14_3_6 rdf:type owl:NamedIndividual ,
                                       :OuterMold ;
-                             :belongsToPeriod :YinxuPeriodIV ;
-                             :excavatedFrom <https://w3id.org/BCSO/2000AGT142> ;
-                             :involvesTechnique :Tech_BlockMoldCasting ;
-                             :hasDimension "高2.1厘米,直径2.2-3厘米,厚约0.8厘米"@zh ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
+                             :excavatedFrom :2000AGT142 ;
+                             :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                             :objectHasDimension "高2.1厘米,直径2.2-3厘米,厚约0.8厘米"@zh ;
                              rdfs:label "2000AGT143:6 爵柱帽范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_3_7
 :XiaomintunObj_2000AGT14_3_7 rdf:type owl:NamedIndividual ,
                                       :OuterMold ;
-                             :belongsToPeriod :YinxuPeriodIV ;
-                             :excavatedFrom <https://w3id.org/BCSO/2000AGT142> ;
-                             :involvesTechnique :Tech_BlockMoldCasting ;
-                             :hasDimension "高10.9厘米,上宽8.1厘米,厚约2.4厘米"@zh ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
+                             :excavatedFrom :2000AGT142 ;
+                             :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                             :objectHasDimension "高10.9厘米,上宽8.1厘米,厚约2.4厘米"@zh ;
                              rdfs:label "2000AGT143:7 鸟首范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT14_4_1
 :XiaomintunObj_2000AGT14_4_1 rdf:type owl:NamedIndividual ,
                                       :OuterMold ;
-                             :belongsToPeriod :YinxuPeriodIV ;
-                             :excavatedFrom <https://w3id.org/BCSO/2000AGT144> ;
-                             :involvesTechnique :Tech_BlockMoldCasting ;
-                             :hasDimension "残长7.2厘米,残宽4.1厘米,厚约2.3厘米"@zh ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
+                             :excavatedFrom :2000AGT144 ;
+                             :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                             :objectHasDimension "残长7.2厘米,残宽4.1厘米,厚约2.3厘米"@zh ;
                              rdfs:label "2000AGT144:1 数字范_易卦范_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2000AGT15RPit_1
 :XiaomintunObj_2000AGT15RPit_1 rdf:type owl:NamedIndividual ,
                                         :MasterPattern ;
-                               :belongsToPeriod :YinxuPeriodIII_IV ;
-                               :excavatedFrom <https://w3id.org/BCSO/2000AGT15RP> ;
-                               :involvesTechnique :Tech_MoldMaking ;
-                               :hasDimension "残高5.2厘米,宽5.2厘米"@zh ;
+                               :objectBelongsToPeriod :YinxuPeriodIII_IV ;
+                               :excavatedFrom :2000AGT15RP ;
+                               :objectInvolvesTechnique :Tech_MoldMaking ;
+                               :objectHasDimension "残高5.2厘米,宽5.2厘米"@zh ;
                                rdfs:label "2000AGT15扰坑:1 牛首模"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH19_1
 :XiaomintunObj_2001AGH19_1 rdf:type owl:NamedIndividual ,
                                     :OuterMold ;
-                           :belongsToPeriod :YinxuPeriodIII ;
+                           :objectBelongsToPeriod :YinxuPeriodIII ;
                            :excavatedFrom :Xiaomintun2001AGH19 ;
-                           :involvesTechnique :Tech_BlockMoldCasting ;
-                           :hasDimension "耳高7厘米,宽6.6厘米,厚约2.8厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                           :objectHasDimension "耳高7厘米,宽6.6厘米,厚约2.8厘米"@zh ;
                            rdfs:label "2001AGH19:1 鼎耳范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH19_4
 :XiaomintunObj_2001AGH19_4 rdf:type owl:NamedIndividual ,
                                     :OuterMold ;
-                           :belongsToPeriod :YinxuPeriodIII ;
+                           :objectBelongsToPeriod :YinxuPeriodIII ;
                            :excavatedFrom :Xiaomintun2001AGH19 ;
-                           :involvesTechnique :Tech_BlockMoldCasting ;
-                           :hasDimension "残高7.5厘米,厚约2.8厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                           :objectHasDimension "残高7.5厘米,厚约2.8厘米"@zh ;
                            rdfs:label "2001AGH19:4 爵_角_范_腹部+錾部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH19_8
 :XiaomintunObj_2001AGH19_8 rdf:type owl:NamedIndividual ,
                                     :Crucible ;
-                           :belongsToPeriod :YinxuPeriodIII ;
+                           :objectBelongsToPeriod :YinxuPeriodIII ;
                            :excavatedFrom :Xiaomintun2001AGH19 ;
-                           :involvesTechnique :Tech_CopperSmelting ;
-                           :hasDimension "弦长68毫米,弦高3毫米,直径约390毫米,厚14毫米"@zh ;
+                           :objectInvolvesTechnique :Tech_CopperMelting ;
+                           :objectHasDimension "弦长68毫米,弦高3毫米,直径约390毫米,厚14毫米"@zh ;
                            rdfs:label "2001AGH19:8 夹砂炉_坩埚_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH1_3
 :XiaomintunObj_2001AGH1_3 rdf:type owl:NamedIndividual ,
                                    :OuterMold ;
-                          :belongsToPeriod :YinxuPeriodIV ;
+                          :objectBelongsToPeriod :YinxuPeriodIV ;
                           :excavatedFrom :Xiaomintun2001AGH1 ;
-                          :involvesTechnique :Tech_BlockMoldCasting ;
-                          :hasDimension "高8.2厘米,宽3.8厘米,厚约3.2厘米"@zh ;
+                          :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                          :objectHasDimension "高8.2厘米,宽3.8厘米,厚约3.2厘米"@zh ;
                           rdfs:label "2001AGH1:3 文字范_爵/角錾范_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH1_4
 :XiaomintunObj_2001AGH1_4 rdf:type owl:NamedIndividual ,
                                    :GrindingStone ;
-                          :belongsToPeriod :YinxuPeriodIV ;
+                          :objectBelongsToPeriod :YinxuPeriodIV ;
                           :excavatedFrom :Xiaomintun2001AGH1 ;
-                          :involvesTechnique :Tech_Polishing ;
-                          :hasDimension "直径约6.5厘米,厚约2.3厘米"@zh ;
+                          :objectInvolvesTechnique :Tech_Polishing ;
+                          :objectHasDimension "直径约6.5厘米,厚约2.3厘米"@zh ;
                           rdfs:label "2001AGH1:4 磨石"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH1_6
 :XiaomintunObj_2001AGH1_6 rdf:type owl:NamedIndividual ,
                                    :BellowsPipe ;
-                          :belongsToPeriod :YinxuPeriodIV ;
+                          :objectBelongsToPeriod :YinxuPeriodIV ;
                           :excavatedFrom :Xiaomintun2001AGH1 ;
-                          :involvesTechnique :Tech_CopperSmelting ;
-                          :hasDimension "长约5.5厘米,孔径0.8-1厘米"@zh ;
+                          :objectInvolvesTechnique :Tech_CopperMelting ;
+                          :objectHasDimension "长约5.5厘米,孔径0.8-1厘米"@zh ;
                           rdfs:label "2001AGH1:6 陶管_鼓风管_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH23_3
 :XiaomintunObj_2001AGH23_3 rdf:type owl:NamedIndividual ,
                                     :OuterMold ;
-                           :belongsToPeriod :YinxuPeriodIV ;
+                           :objectBelongsToPeriod :YinxuPeriodIV ;
                            :excavatedFrom :Xiaomintun2001AGH23 ;
-                           :involvesTechnique :Tech_BlockMoldCasting ;
-                           :hasDimension "残高8.9厘米,截面长约2.7厘米,宽1.6-2.7厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                           :objectHasDimension "残高8.9厘米,截面长约2.7厘米,宽1.6-2.7厘米"@zh ;
                            rdfs:label "2001AGH23:3 数字范_易卦范,鼎耳范_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH23_4
 :XiaomintunObj_2001AGH23_4 rdf:type owl:NamedIndividual ,
                                     :Crucible ;
-                           :belongsToPeriod :YinxuPeriodIV ;
+                           :objectBelongsToPeriod :YinxuPeriodIV ;
                            :excavatedFrom :Xiaomintun2001AGH23 ;
-                           :involvesTechnique :Tech_CopperSmelting ;
-                           :hasDimension "弦长49毫米,弦高2毫米,直径约300毫米,厚20毫米"@zh ;
+                           :objectInvolvesTechnique :Tech_CopperMelting ;
+                           :objectHasDimension "弦长49毫米,弦高2毫米,直径约300毫米,厚20毫米"@zh ;
                            rdfs:label "2001AGH23:4 夹砂炉_坩埚_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH24_1
 :XiaomintunObj_2001AGH24_1 rdf:type owl:NamedIndividual ,
                                     :OuterMold ;
-                           :belongsToPeriod :YinxuPeriodIV ;
+                           :objectBelongsToPeriod :YinxuPeriodIV ;
                            :excavatedFrom :Xiaomintun2001AGH24 ;
-                           :involvesTechnique :Tech_BlockMoldCasting ;
-                           :hasDimension "钮高3厘米,宽3-4.5厘米,厚约3.4厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                           :objectHasDimension "钮高3厘米,宽3-4.5厘米,厚约3.4厘米"@zh ;
                            rdfs:label "2001AGH24:1 盖钮范_彝/斝盖钮_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH24_2
 :XiaomintunObj_2001AGH24_2 rdf:type owl:NamedIndividual ,
                                     :Core ;
-                           :belongsToPeriod :YinxuPeriodIV ;
+                           :objectBelongsToPeriod :YinxuPeriodIV ;
                            :excavatedFrom :Xiaomintun2001AGH24 ;
-                           :involvesTechnique :Tech_MoldMaking ;
-                           :hasDimension "残长6.8厘米,宽7.2厘米,厚约3.8厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_MoldMaking ;
+                           :objectHasDimension "残长6.8厘米,宽7.2厘米,厚约3.8厘米"@zh ;
                            rdfs:label "2001AGH24:2 盘芯"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH24_3
 :XiaomintunObj_2001AGH24_3 rdf:type owl:NamedIndividual ,
                                     :BellowsPipe ;
-                           :belongsToPeriod :YinxuPeriodIV ;
+                           :objectBelongsToPeriod :YinxuPeriodIV ;
                            :excavatedFrom :Xiaomintun2001AGH24 ;
-                           :involvesTechnique :Tech_CopperSmelting ;
-                           :hasDimension "长约5厘米,孔径0.7-1厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_CopperMelting ;
+                           :objectHasDimension "长约5厘米,孔径0.7-1厘米"@zh ;
                            rdfs:label "2001AGH24:3 陶管_鼓风管_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH25_123
 :XiaomintunObj_2001AGH25_123 rdf:type owl:NamedIndividual ,
                                       :OuterMold ;
-                             :belongsToPeriod :YinxuPeriodIV ;
+                             :objectBelongsToPeriod :YinxuPeriodIV ;
                              :excavatedFrom :Xiaomintun2001AGH25 ;
-                             :involvesTechnique :Tech_BlockMoldCasting ;
-                             :hasDimension "H25:1厚约5厘米;H25:2厚约5.1厘米;H25:3厚约4.8厘米"@zh ;
+                             :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                             :objectHasDimension "H25:1厚约5厘米;H25:2厚约5.1厘米;H25:3厚约4.8厘米"@zh ;
                              rdfs:label "2001AGH25:1_2_3 器盖范_卣盖_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH27_2
 :XiaomintunObj_2001AGH27_2 rdf:type owl:NamedIndividual ,
                                     :Core ;
-                           :belongsToPeriod :YinxuPeriodIII ;
+                           :objectBelongsToPeriod :YinxuPeriodIII ;
                            :excavatedFrom :Xiaomintun2001AGH27 ;
-                           :involvesTechnique :Tech_MoldMaking ;
-                           :hasDimension "残长8厘米,甬径2-3.2厘米,最宽处4.3厘米,厚约1.9厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_MoldMaking ;
+                           :objectHasDimension "残长8厘米,甬径2-3.2厘米,最宽处4.3厘米,厚约1.9厘米"@zh ;
                            rdfs:label "2001AGH27:2 矛芯"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH27_3
 :XiaomintunObj_2001AGH27_3 rdf:type owl:NamedIndividual ,
                                     :ProductionEquipment ;
-                           :belongsToPeriod :YinxuPeriodIII ;
+                           :objectBelongsToPeriod :YinxuPeriodIII ;
                            :excavatedFrom :Xiaomintun2001AGH27 ;
-                           :involvesTechnique :Tech_Polishing ;
-                           :hasDimension "高约5.1厘米,直径4.9-5.3厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_Polishing ;
+                           :objectHasDimension "高约5.1厘米,直径4.9-5.3厘米"@zh ;
                            rdfs:label "2001AGH27:3 陶拍"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH28_1
 :XiaomintunObj_2001AGH28_1 rdf:type owl:NamedIndividual ,
                                     :OuterMold ;
-                           :belongsToPeriod :YinxuPeriodIII ;
+                           :objectBelongsToPeriod :YinxuPeriodIII ;
                            :excavatedFrom :Xiaomintun2001AGH28 ;
-                           :involvesTechnique :Tech_BlockMoldCasting ;
-                           :hasDimension "高8.5厘米,厚约5.2厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                           :objectHasDimension "高8.5厘米,厚约5.2厘米"@zh ;
                            rdfs:label "2001AGH28:1 圆斝范_口部+颈部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH28_10
 :XiaomintunObj_2001AGH28_10 rdf:type owl:NamedIndividual ,
                                      :OuterMold ;
-                            :belongsToPeriod :YinxuPeriodIII ;
+                            :objectBelongsToPeriod :YinxuPeriodIII ;
                             :excavatedFrom :Xiaomintun2001AGH28 ;
-                            :involvesTechnique :Tech_BlockMoldCasting ;
-                            :hasDimension "残高9.4厘米,厚约2.2厘米"@zh ;
+                            :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                            :objectHasDimension "残高9.4厘米,厚约2.2厘米"@zh ;
                             rdfs:label "2001AGH28:10 觚范_下部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH28_12
 :XiaomintunObj_2001AGH28_12 rdf:type owl:NamedIndividual ,
                                      :Core ;
-                            :belongsToPeriod :YinxuPeriodIII ;
+                            :objectBelongsToPeriod :YinxuPeriodIII ;
                             :excavatedFrom :Xiaomintun2001AGH28 ;
-                            :involvesTechnique :Tech_MoldMaking ;
-                            :hasDimension "残长3.8厘米,直径1.8-2.8厘米"@zh ;
+                            :objectInvolvesTechnique :Tech_MoldMaking ;
+                            :objectHasDimension "残长3.8厘米,直径1.8-2.8厘米"@zh ;
                             rdfs:label "2001AGH28:12 回炉芯_暗芯_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH28_4
 :XiaomintunObj_2001AGH28_4 rdf:type owl:NamedIndividual ,
                                     :OuterMold ;
-                           :belongsToPeriod :YinxuPeriodIII ;
+                           :objectBelongsToPeriod :YinxuPeriodIII ;
                            :excavatedFrom :Xiaomintun2001AGH28 ;
-                           :involvesTechnique :Tech_BlockMoldCasting ;
-                           :hasDimension "高15.4厘米,厚约4.8厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                           :objectHasDimension "高15.4厘米,厚约4.8厘米"@zh ;
                            rdfs:label "2001AGH28:4 圆斝范_下腹部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH28_7
 :XiaomintunObj_2001AGH28_7 rdf:type owl:NamedIndividual ,
                                     :OuterMold ;
-                           :belongsToPeriod :YinxuPeriodIII ;
+                           :objectBelongsToPeriod :YinxuPeriodIII ;
                            :excavatedFrom :Xiaomintun2001AGH28 ;
-                           :involvesTechnique :Tech_BlockMoldCasting ;
-                           :hasDimension "高12.2厘米,厚3.3-4.8厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                           :objectHasDimension "高12.2厘米,厚3.3-4.8厘米"@zh ;
                            rdfs:label "2001AGH28:7 鼎足范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH2_1
 :XiaomintunObj_2001AGH2_1 rdf:type owl:NamedIndividual ,
                                    :OuterMold ;
-                          :belongsToPeriod :YinxuPeriodIV ;
+                          :objectBelongsToPeriod :YinxuPeriodIV ;
                           :excavatedFrom :Xiaomintun2001AGH2 ;
-                          :involvesTechnique :Tech_BlockMoldCasting ;
-                          :hasDimension "长5.8厘米,宽3.4厘米,厚1.4-2.1厘米"@zh ;
+                          :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                          :objectHasDimension "长5.8厘米,宽3.4厘米,厚1.4-2.1厘米"@zh ;
                           rdfs:label "2001AGH2:1 鱼纹范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH2_2
 :XiaomintunObj_2001AGH2_2 rdf:type owl:NamedIndividual ,
                                    :Core ;
-                          :belongsToPeriod :YinxuPeriodIV ;
+                          :objectBelongsToPeriod :YinxuPeriodIV ;
                           :excavatedFrom :Xiaomintun2001AGH2 ;
-                          :involvesTechnique :Tech_MoldMaking ;
-                          :hasDimension "高约6.2厘米,宽约4.4厘米,厚约3厘米"@zh ;
+                          :objectInvolvesTechnique :Tech_MoldMaking ;
+                          :objectHasDimension "高约6.2厘米,宽约4.4厘米,厚约3厘米"@zh ;
                           rdfs:label "2001AGH2:2 铭文芯"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH2_3
 :XiaomintunObj_2001AGH2_3 rdf:type owl:NamedIndividual ,
                                    :MasterPattern ;
-                          :belongsToPeriod :YinxuPeriodIV ;
+                          :objectBelongsToPeriod :YinxuPeriodIV ;
                           :excavatedFrom :Xiaomintun2001AGH2 ;
-                          :involvesTechnique :Tech_MoldMaking ;
-                          :hasDimension "残高7.6厘米,边长约3.6厘米"@zh ;
+                          :objectInvolvesTechnique :Tech_MoldMaking ;
+                          :objectHasDimension "残高7.6厘米,边长约3.6厘米"@zh ;
                           rdfs:label "2001AGH2:3 不明模"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH30_2
 :XiaomintunObj_2001AGH30_2 rdf:type owl:NamedIndividual ,
                                     :MasterPattern ;
-                           :belongsToPeriod :YinxuPeriodIV ;
+                           :objectBelongsToPeriod :YinxuPeriodIV ;
                            :excavatedFrom :Xiaomintun2001AGH30 ;
-                           :involvesTechnique :Tech_MoldMaking ;
-                           :hasDimension "残高4厘米,截面直径2.3-3.1厘米"@zh ;
+                           :objectInvolvesTechnique :Tech_MoldMaking ;
+                           :objectHasDimension "残高4厘米,截面直径2.3-3.1厘米"@zh ;
                            rdfs:label "2001AGH30:2 耳模"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGH30_3
 :XiaomintunObj_2001AGH30_3 rdf:type owl:NamedIndividual ,
                                     :FinishingTool ;
-                           :belongsToPeriod :YinxuPeriodIV ;
+                           :objectBelongsToPeriod :YinxuPeriodIV ;
                            :excavatedFrom :Xiaomintun2001AGH30 ;
-                           :involvesTechnique :Tech_Polishing ;
+                           :objectInvolvesTechnique :Tech_Polishing ;
                            :isComposedOf :Copper ;
-                           :hasDimension "通长13.5厘米,柄长4.6厘米"@zh ;
+                           :objectHasDimension "通长13.5厘米,柄长4.6厘米"@zh ;
                            rdfs:label "2001AGH30:3 铜削"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGT4_3_1
 :XiaomintunObj_2001AGT4_3_1 rdf:type owl:NamedIndividual ,
                                      :FinishingTool ;
-                            :belongsToPeriod :YinxuPeriodIII ;
-                            :excavatedFrom <https://w3id.org/BCSO/2001AGT4_3> ;
-                            :involvesTechnique :Tech_Polishing ;
+                            :objectBelongsToPeriod :YinxuPeriodIII ;
+                            :excavatedFrom :2001AGT4_3 ;
+                            :objectInvolvesTechnique :Tech_Polishing ;
                             :isComposedOf :Copper ;
-                            :hasDimension "通长约25.5厘米,柄长11.8厘米"@zh ;
+                            :objectHasDimension "通长约25.5厘米,柄长11.8厘米"@zh ;
                             rdfs:label "2001AGT43:1 铜削"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGT7KRPit_1
 :XiaomintunObj_2001AGT7KRPit_1 rdf:type owl:NamedIndividual ,
                                         :MasterPattern ;
-                               :belongsToPeriod :YinxuPeriodIII_IV ;
-                               :excavatedFrom <https://w3id.org/BCSO/2001AGT7KRP> ;
-                               :involvesTechnique :Tech_MoldMaking ;
-                               :hasDimension "高4.8厘米,涡径2.5厘米,涡深1.5厘米"@zh ;
+                               :objectBelongsToPeriod :YinxuPeriodIII_IV ;
+                               :excavatedFrom :2001AGT7KRP ;
+                               :objectInvolvesTechnique :Tech_MoldMaking ;
+                               :objectHasDimension "高4.8厘米,涡径2.5厘米,涡深1.5厘米"@zh ;
                                rdfs:label "2001AGT7扩扰坑:1 柱帽模_爵/斝柱帽_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_2001AGT7RPit_1
 :XiaomintunObj_2001AGT7RPit_1 rdf:type owl:NamedIndividual ,
                                        :Core ;
-                              :belongsToPeriod :YinxuPeriodIII_IV ;
-                              :excavatedFrom <https://w3id.org/BCSO/2001AGT7RP> ;
-                              :involvesTechnique :Tech_MoldMaking ;
-                              :hasDimension "高约3.5厘米,厚约2.2厘米"@zh ;
+                              :objectBelongsToPeriod :YinxuPeriodIII_IV ;
+                              :excavatedFrom :2001AGT7RP ;
+                              :objectInvolvesTechnique :Tech_MoldMaking ;
+                              :objectHasDimension "高约3.5厘米,厚约2.2厘米"@zh ;
                               rdfs:label "2001AGT7扰坑:1 回炉芯_暗芯_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_H214_1
 :XiaomintunObj_H214_1 rdf:type owl:NamedIndividual ,
                                :OuterMold ;
-                      :belongsToPeriod :YinxuPeriodIII_IV ;
+                      :objectBelongsToPeriod :YinxuPeriodIII_IV ;
                       :excavatedFrom :Xiaomintun2003AXS_H214 ;
-                      :involvesTechnique :Tech_BlockMoldCasting ;
+                      :objectInvolvesTechnique :Tech_BlockMoldCasting ;
                       rdfs:label "H214:1 数字范_筮数易卦范_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_H24_1
 :XiaomintunObj_H24_1 rdf:type owl:NamedIndividual ,
                               :OuterMold ;
-                     :belongsToPeriod :YinxuPeriodIII_IV ;
+                     :objectBelongsToPeriod :YinxuPeriodIII_IV ;
                      :excavatedFrom :Xiaomintun2003AXS_H24 ;
-                     :involvesTechnique :Tech_BlockMoldCasting ;
-                     :hasDimension "范径约24厘米,盖径约19.6厘米,厚3~5.6厘米"@zh ;
+                     :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                     :objectHasDimension "范径约24厘米,盖径约19.6厘米,厚3~5.6厘米"@zh ;
                      rdfs:label "H24:1 器盖范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_H315_4_1
 :XiaomintunObj_H315_4_1 rdf:type owl:NamedIndividual ,
                                  :Crucible ;
-                        :belongsToPeriod :YinxuPeriodIII_IV ;
+                        :objectBelongsToPeriod :YinxuPeriodIII_IV ;
                         :excavatedFrom :Xiaomintun2003AXS_H315第4层 ;
-                        :involvesTechnique :Tech_CopperSmelting ;
-                        :hasDimension "弦长7.8厘米,弦高0.3厘米,复原直径约47厘米,厚2.5厘米"@zh ;
+                        :objectInvolvesTechnique :Tech_CopperMelting ;
+                        :objectHasDimension "弦长7.8厘米,弦高0.3厘米,复原直径约47厘米,厚2.5厘米"@zh ;
                         rdfs:label "H3154:1 夹砂炉_坩埚_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_H420_1
 :XiaomintunObj_H420_1 rdf:type owl:NamedIndividual ,
                                :ClayStripBuiltFurnace ;
-                      :belongsToPeriod :YinxuPeriodIII_IV ;
+                      :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                       :excavatedFrom :Xiaomintun2003AXS_H420 ;
-                      :involvesTechnique :Tech_CopperSmelting ;
-                      :hasDimension "弦长20厘米,弦高1厘米,复原直径约100厘米,厚5厘米"@zh ;
+                      :featureInvolvesTechnique :Tech_CopperMelting ;
+                      :featureHasDimension "弦长20厘米,弦高1厘米,复原直径约100厘米,厚5厘米"@zh ;
                       rdfs:label "H420:1 草泥条筑式熔炉"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_H481_3_1
 :XiaomintunObj_H481_3_1 rdf:type owl:NamedIndividual ,
                                  :OuterMold ;
-                        :belongsToPeriod :YinxuPeriodIII_IV ;
+                        :objectBelongsToPeriod :YinxuPeriodIII_IV ;
                         :excavatedFrom :Xiaomintun2003AXS_H481第3层 ;
-                        :involvesTechnique :Tech_BlockMoldCasting ;
-                        :hasDimension "高10厘米,耳高4.4厘米,厚1.8~2.7厘米"@zh ;
+                        :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                        :objectHasDimension "高10厘米,耳高4.4厘米,厚1.8~2.7厘米"@zh ;
                         rdfs:label "H4813:1 圆鼎范_耳部+上腹部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_H683_1
 :XiaomintunObj_H683_1 rdf:type owl:NamedIndividual ,
                                :MasterPattern ;
-                      :belongsToPeriod :YinxuPeriodIII_IV ;
+                      :objectBelongsToPeriod :YinxuPeriodIII_IV ;
                       :excavatedFrom :Xiaomintun2003AXS_H683 ;
-                      :involvesTechnique :Tech_MoldMaking ;
-                      :hasDimension "腹高约9.4厘米,耳高5.2厘米,胎厚约5.2厘米"@zh ;
+                      :objectInvolvesTechnique :Tech_MoldMaking ;
+                      :objectHasDimension "腹高约9.4厘米,耳高5.2厘米,胎厚约5.2厘米"@zh ;
                       rdfs:label "H683:1 分裆鼎模"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_H683_2
 :XiaomintunObj_H683_2 rdf:type owl:NamedIndividual ,
                                :MasterPattern ;
-                      :belongsToPeriod :YinxuPeriodIII_IV ;
+                      :objectBelongsToPeriod :YinxuPeriodIII_IV ;
                       :excavatedFrom :Xiaomintun2003AXS_H683 ;
-                      :involvesTechnique :Tech_MoldMaking ;
-                      :hasDimension "耳高7.5厘米,座高9.7厘米"@zh ;
+                      :objectInvolvesTechnique :Tech_MoldMaking ;
+                      :objectHasDimension "耳高7.5厘米,座高9.7厘米"@zh ;
                       rdfs:label "H683:2 器耳兽头模"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_H683_3
 :XiaomintunObj_H683_3 rdf:type owl:NamedIndividual ,
                                :OuterMold ;
-                      :belongsToPeriod :YinxuPeriodIII_IV ;
+                      :objectBelongsToPeriod :YinxuPeriodIII_IV ;
                       :excavatedFrom :Xiaomintun2003AXS_H683 ;
-                      :involvesTechnique :Tech_BlockMoldCasting ;
-                      :hasDimension "高17.3厘米,最厚处约5.6厘米"@zh ;
+                      :objectInvolvesTechnique :Tech_BlockMoldCasting ;
+                      :objectHasDimension "高17.3厘米,最厚处约5.6厘米"@zh ;
                       rdfs:label "H683:3 簋范_口部+腹部_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_H683_4
 :XiaomintunObj_H683_4 rdf:type owl:NamedIndividual ,
                                :Core ;
-                      :belongsToPeriod :YinxuPeriodIII_IV ;
+                      :objectBelongsToPeriod :YinxuPeriodIII_IV ;
                       :excavatedFrom :Xiaomintun2003AXS_H683 ;
-                      :involvesTechnique :Tech_MoldMaking ;
-                      :hasDimension "通长约16厘米,芯残长10厘米"@zh ;
+                      :objectInvolvesTechnique :Tech_MoldMaking ;
+                      :objectHasDimension "通长约16厘米,芯残长10厘米"@zh ;
                       rdfs:label "H683:4 矛芯"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_T1806_4_1
 :XiaomintunObj_T1806_4_1 rdf:type owl:NamedIndividual ,
                                   :OuterMold ;
-                         :belongsToPeriod :YinxuPeriodIII_IV ;
-                         :excavatedFrom <https://w3id.org/BCSO/2003AXS_T1806_4> ;
-                         :involvesTechnique :Tech_BlockMoldCasting ;
+                         :objectBelongsToPeriod :YinxuPeriodIII_IV ;
+                         :excavatedFrom :2003AXS_T1806_4 ;
+                         :objectInvolvesTechnique :Tech_BlockMoldCasting ;
                          rdfs:label "T18064:1 字范"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_T1906_7_1
 :XiaomintunObj_T1906_7_1 rdf:type owl:NamedIndividual ,
                                   :Core ;
-                         :belongsToPeriod :YinxuPeriodIII_IV ;
-                         :excavatedFrom <https://w3id.org/BCSO/2003AXS_T1906_7> ;
-                         :involvesTechnique :Tech_MoldMaking ;
-                         :hasDimension "高13.4厘米,圈足高5厘米,圈足径10.2~14.5厘米"@zh ;
+                         :objectBelongsToPeriod :YinxuPeriodIII_IV ;
+                         :excavatedFrom :2003AXS_T1906_7 ;
+                         :objectInvolvesTechnique :Tech_MoldMaking ;
+                         :objectHasDimension "高13.4厘米,圈足高5厘米,圈足径10.2~14.5厘米"@zh ;
                          rdfs:label "T19067:1 卣圈足芯"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunObj_T1907_7_12
 :XiaomintunObj_T1907_7_12 rdf:type owl:NamedIndividual ,
                                    :OuterMold ;
-                          :belongsToPeriod :YinxuPeriodIII_IV ;
-                          :excavatedFrom <https://w3id.org/BCSO/2003AXS_T1907_7> ;
-                          :involvesTechnique :Tech_MoldMaking ;
-                          :hasDimension "高22厘米,耳高4.4厘米,厚1.4~3.3厘米"@zh ;
+                          :objectBelongsToPeriod :YinxuPeriodIII_IV ;
+                          :excavatedFrom :2003AXS_T1907_7 ;
+                          :objectInvolvesTechnique :Tech_MoldMaking ;
+                          :objectHasDimension "高22厘米,耳高4.4厘米,厚1.4~3.3厘米"@zh ;
                           rdfs:label "T19077:1_2 分裆鼎范_两扇扣合_"@zh .
 
 
 ###  https://w3id.org/BCSO#XiaomintunSite
 :XiaomintunSite rdf:type owl:NamedIndividual ,
                          :CastingSite ;
-                :belongsToPeriod :YinxuPeriodIII ,
+                :siteBelongsToPeriod :YinxuPeriodIII ,
                                  :YinxuPeriodIV ;
                 :hasFeature :Xiaomintun2000AGH13 ,
                             :Xiaomintun2000AGH29 ,
@@ -2287,17 +2287,17 @@ crm:E7_Activity rdf:type owl:Class .
                             :Xiaomintun2003AXS_H481第3层 ,
                             :Xiaomintun2003AXS_H683 ,
                             :XiaomintunY1_F6内窑址_ ,
-                            <https://w3id.org/BCSO/2000AGM5049> ,
-                            <https://w3id.org/BCSO/2000AGT102> ,
-                            <https://w3id.org/BCSO/2000AGT103> ,
-                            <https://w3id.org/BCSO/2000AGT142> ,
-                            <https://w3id.org/BCSO/2000AGT144> ,
-                            <https://w3id.org/BCSO/2000AGT14K2> ,
-                            <https://w3id.org/BCSO/2001AGT4_3> ,
-                            <https://w3id.org/BCSO/2001AGT7RP> ,
-                            <https://w3id.org/BCSO/2003AXS_T1806_4> ,
-                            <https://w3id.org/BCSO/2003AXS_T1906_7> ,
-                            <https://w3id.org/BCSO/2003AXS_T1907_7> ;
+                            :2000AGM5049 ,
+                            :2000AGT102 ,
+                            :2000AGT103 ,
+                            :2000AGT142 ,
+                            :2000AGT144 ,
+                            :2000AGT14K2 ,
+                            :2001AGT4_3 ,
+                            :2001AGT7RP ,
+                            :2003AXS_T1806_4 ,
+                            :2003AXS_T1906_7 ,
+                            :2003AXS_T1907_7 ;
                 :isLocatedIn :YinxuSiteCluster ;
                 rdfs:label "Xiaomintun Shang Dynasty Bronze Casting Site"@en ,
                            "孝民屯商代铸铜遗址"@zh .
@@ -2306,8 +2306,8 @@ crm:E7_Activity rdf:type owl:Class .
 ###  https://w3id.org/BCSO#XiaomintunY1_F6内窑址_
 :XiaomintunY1_F6内窑址_ rdf:type owl:NamedIndividual ,
                               :MoldKiln ;
-                     :belongsToPeriod :YinxuPeriodIII ;
-                     :hasDimension "残存部分推测原为方形或长方形，东西残长1.86米,南北残宽0.4米，残高0.6米"@zh ;
+                     :featureBelongsToPeriod :YinxuPeriodIII ;
+                     :featureHasDimension "残存部分推测原为方形或长方形，东西残长1.86米,南北残宽0.4米，残高0.6米"@zh ;
                      :hasStratigraphicRelation "属于F6遗存,上部已被破坏,下部大部分被东周墓M5329破坏"@zh ;
                      rdfs:comment "窑址（推测为烘范窑）"@zh ;
                      rdfs:label "Y1（F6内窑址）"@zh .
@@ -2341,94 +2341,94 @@ crm:E7_Activity rdf:type owl:Class .
                              "殷墟"@zh .
 
 
-###  https://w3id.org/BCSO/2000AGM5049
-<https://w3id.org/BCSO/2000AGM5049> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2000AGM5049
+:2000AGM5049 rdf:type owl:NamedIndividual ,
                                              :Pit ;
-                                    :belongsToPeriod :YinxuPeriodIV ;
+                                    :featureBelongsToPeriod :YinxuPeriodIV ;
                                     rdfs:label "2000AGM5049填土"@zh .
 
 
-###  https://w3id.org/BCSO/2000AGT102
-<https://w3id.org/BCSO/2000AGT102> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2000AGT102
+:2000AGT102 rdf:type owl:NamedIndividual ,
                                             :Pit ;
-                                   :belongsToPeriod :YinxuPeriodIV ;
+                                   :featureBelongsToPeriod :YinxuPeriodIV ;
                                    rdfs:label "2000AGT10②层"@zh .
 
 
-###  https://w3id.org/BCSO/2000AGT103
-<https://w3id.org/BCSO/2000AGT103> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2000AGT103
+:2000AGT103 rdf:type owl:NamedIndividual ,
                                             :Pit ;
-                                   :belongsToPeriod :YinxuPeriodIV ;
+                                   :featureBelongsToPeriod :YinxuPeriodIV ;
                                    rdfs:label "2000AGT10③层"@zh .
 
 
-###  https://w3id.org/BCSO/2000AGT142
-<https://w3id.org/BCSO/2000AGT142> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2000AGT142
+:2000AGT142 rdf:type owl:NamedIndividual ,
                                             :Pit ;
-                                   :belongsToPeriod :YinxuPeriodIV ;
+                                   :featureBelongsToPeriod :YinxuPeriodIV ;
                                    rdfs:label "2000AGT14②层"@zh .
 
 
-###  https://w3id.org/BCSO/2000AGT144
-<https://w3id.org/BCSO/2000AGT144> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2000AGT144
+:2000AGT144 rdf:type owl:NamedIndividual ,
                                             :Pit ;
-                                   :belongsToPeriod :YinxuPeriodIV ;
+                                   :featureBelongsToPeriod :YinxuPeriodIV ;
                                    rdfs:label "2000AGT14④层"@zh .
 
 
-###  https://w3id.org/BCSO/2000AGT14K2
-<https://w3id.org/BCSO/2000AGT14K2> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2000AGT14K2
+:2000AGT14K2 rdf:type owl:NamedIndividual ,
                                              :Pit ;
-                                    :belongsToPeriod :YinxuPeriodIV ;
+                                    :featureBelongsToPeriod :YinxuPeriodIV ;
                                     rdfs:label "2000AGT14扩②层"@zh .
 
 
-###  https://w3id.org/BCSO/2000AGT15RP
-<https://w3id.org/BCSO/2000AGT15RP> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2000AGT15RP
+:2000AGT15RP rdf:type owl:NamedIndividual ,
                                              :Pit ;
-                                    :belongsToPeriod :YinxuPeriodIII_IV ;
+                                    :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                                     rdfs:label "2000AGT15扰坑"@zh .
 
 
-###  https://w3id.org/BCSO/2001AGT4_3
-<https://w3id.org/BCSO/2001AGT4_3> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2001AGT4_3
+:2001AGT4_3 rdf:type owl:NamedIndividual ,
                                             :Pit ;
-                                   :belongsToPeriod :YinxuPeriodIII ;
+                                   :featureBelongsToPeriod :YinxuPeriodIII ;
                                    rdfs:label "2001AGT4③层"@zh .
 
 
-###  https://w3id.org/BCSO/2001AGT7KRP
-<https://w3id.org/BCSO/2001AGT7KRP> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2001AGT7KRP
+:2001AGT7KRP rdf:type owl:NamedIndividual ,
                                              :Pit ;
-                                    :belongsToPeriod :YinxuPeriodIII_IV ;
+                                    :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                                     rdfs:label "2001AGT7扩扰坑"@zh .
 
 
-###  https://w3id.org/BCSO/2001AGT7RP
-<https://w3id.org/BCSO/2001AGT7RP> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2001AGT7RP
+:2001AGT7RP rdf:type owl:NamedIndividual ,
                                             :Pit ;
-                                   :belongsToPeriod :YinxuPeriodIII_IV ;
+                                   :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                                    rdfs:label "2001AGT7扰坑"@zh .
 
 
-###  https://w3id.org/BCSO/2003AXS_T1806_4
-<https://w3id.org/BCSO/2003AXS_T1806_4> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2003AXS_T1806_4
+:2003AXS_T1806_4 rdf:type owl:NamedIndividual ,
                                                  :AnthropogenicFeature ;
-                                        :belongsToPeriod :YinxuPeriodIII_IV ;
+                                        :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                                         rdfs:label "2003AXS_T1806第4层"@zh .
 
 
-###  https://w3id.org/BCSO/2003AXS_T1906_7
-<https://w3id.org/BCSO/2003AXS_T1906_7> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2003AXS_T1906_7
+:2003AXS_T1906_7 rdf:type owl:NamedIndividual ,
                                                  :AnthropogenicFeature ;
-                                        :belongsToPeriod :YinxuPeriodIII_IV ;
+                                        :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                                         rdfs:label "2003AXS_T1906第7层"@zh .
 
 
-###  https://w3id.org/BCSO/2003AXS_T1907_7
-<https://w3id.org/BCSO/2003AXS_T1907_7> rdf:type owl:NamedIndividual ,
+###  https://w3id.org/BCSO#2003AXS_T1907_7
+:2003AXS_T1907_7 rdf:type owl:NamedIndividual ,
                                                  :AnthropogenicFeature ;
-                                        :belongsToPeriod :YinxuPeriodIII_IV ;
+                                        :featureBelongsToPeriod :YinxuPeriodIII_IV ;
                                         rdfs:label "2003AXS_T1907第7层"@zh .
 
 
