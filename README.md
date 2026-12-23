@@ -167,26 +167,6 @@ The ontology resolves at the persistent URI <https://w3id.org/BCSO>, which redir
 
 ---
 
-## 📎 Citations
-
-If you use BCSO in academic work, please cite the associated publication:
-
-> Jiang M, Huang M, Chen K. (2026). *Bronze Casting Site Ontology: A bilingual ontology for modeling bronze casting production in ancient China*. PeerJ Computer Science. (Manuscript ID 150181, under review)
-
-BibTeX:
-
-```bibtex
-@article{Jiang2026BCSO,
-  author  = {Jiang, Meng and Huang, Mingyu and Chen, Kunlong},
-  title   = {Bronze Casting Site Ontology: A bilingual ontology for modeling bronze casting production in ancient China},
-  journal = {PeerJ Computer Science},
-  year    = {2026},
-  note    = {Manuscript ID 150181, under review}
-}
-```
-
----
-
 ## 🎫 License & Contribution Guidelines
 
 ### License
