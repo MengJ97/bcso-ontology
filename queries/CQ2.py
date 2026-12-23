@@ -68,9 +68,10 @@ def main():
 
     # Locate ontology files relative to this script's directory
     here = Path(__file__).parent
+    base = here if (here / "BCSO.ttl").exists() else here.parent
     g = Graph()
-    g.parse(str(here / "BCSO.ttl"), format="turtle")
-    g.parse(str(here / "BCSO_Xiaomintun.ttl"), format="turtle")
+    g.parse(str(base / "BCSO.ttl"), format="turtle")
+    g.parse(str(base / "BCSO_Xiaomintun.ttl"), format="turtle")
 
     print(f"BCSO Competency Question 2")
     print(f"Question: What is the typological distribution of anthropogenic features at the Xiaomintun site?")

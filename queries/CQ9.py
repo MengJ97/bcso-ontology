@@ -9,7 +9,7 @@ import os
 from rdflib import Graph
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-V2 = os.path.abspath(os.path.join(HERE, '..'))
+V2 = HERE if os.path.exists(os.path.join(HERE, 'BCSO.ttl')) else os.path.abspath(os.path.join(HERE, '..'))
 
 QUERY = """PREFIX bcso: <https://w3id.org/BCSO#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
