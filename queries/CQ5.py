@@ -14,7 +14,7 @@ Usage:
     python CQ5.py
 Requires: rdflib (pip install rdflib)
 Loads:   BCSO.ttl (core ontology schema, TBox)
-         BCSO_Xiaomintun.ttl (instance data, ABox — 137 entities)
+         BCSO_Xiaomintun.ttl (instance data, ABox — 138 entities)
 
 The original SPARQL from Appendix B is included below as a comment for
 reference and for users running it in Protégé's Snap-SPARQL or similar
@@ -26,14 +26,13 @@ tagged literals in multi-pattern JOINs).
 # === Original SPARQL from Appendix B (reference, for Protégé users) ===
 ORIGINAL_SPARQL = """
 PREFIX bcso: <https://w3id.org/BCSO#>
-PREFIX rdfs: <http://www.w3.org/2001/rdf-schema#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 SELECT ?furnace ?type ?dimension
 WHERE {
-bcso:XiaomintunSite bcso:hasFeature ?furnace .
 ?furnace a ?type .
 FILTER(?type IN (bcso:ClayStripBuiltFurnace, bcso:ClayPiledFurnace))
-?furnace bcso:hasDimension ?dimension .
+?furnace (bcso:featureHasDimension|bcso:objectHasDimension) ?dimension .
 }
 ORDER BY ?type
 """
